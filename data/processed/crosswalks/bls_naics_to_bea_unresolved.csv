@@ -1,0 +1,7 @@
+naics_code,mapped_bea_sector,resolution_method,candidate_lookup_basis,candidate_bea_sectors,candidate_count,employment,industry_title
+900000,,unresolved,no_match,,0,11452.4,"Government, excluding state and local education and hospitals"
+9992-3,,unresolved,no_match,,0,8447.4,"State and local government, excluding education and hospitals"
+999300,,unresolved,no_match,,0,6079.5,"Local government, excluding education and hospitals"
+910000,,unresolved,no_match,,0,2993.9,Federal government
+999100,,unresolved,no_match,,0,2392.0,"Federal government, excluding postal service"
+999200,,unresolved,no_match,,0,2370.3,"State government, excluding education and hospitals"

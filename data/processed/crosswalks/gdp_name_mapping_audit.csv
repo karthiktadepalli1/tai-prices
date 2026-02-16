@@ -1,0 +1,486 @@
+table,row_index,label,parent_context,normalized_label,mapped_bea_sector,mapping_method,value
+GO,9,All industries,,all industries,,unmapped,50736556.0
+GO,10,Private industries,,private industries,,unmapped,45309058.0
+GO,11,"Agriculture, forestry, fishing, and hunting",,agriculture forestry fishing and hunting,,unmapped,633845.0
+GO,12,Farms,,farms,111CA,exact_name,565706.0
+GO,13,"Forestry, fishing, and related activities",,forestry fishing and related activities,113FF,exact_name,68139.0
+GO,14,Mining,,mining,,unmapped,706405.0
+GO,15,Oil and gas extraction,,oil and gas extraction,211,exact_name,455994.0
+GO,16,"Mining, except oil and gas",,mining except oil and gas,212,exact_name,139851.0
+GO,17,Support activities for mining,,support activities for mining,213,exact_name,110560.0
+GO,18,Utilities,,utilities,22,exact_name,643271.0
+GO,19,Construction,,construction,23,exact_name,2511507.0
+GO,20,Manufacturing,,manufacturing,,unmapped,7134606.0
+GO,21,Durable goods,,durable goods,,unmapped,3564945.0
+GO,22,Wood products,,wood products,321,exact_name,174156.0
+GO,23,Nonmetallic mineral products,,nonmetallic mineral products,327,exact_name,175289.0
+GO,24,Primary metals,,primary metals,331,exact_name,302100.0
+GO,25,Fabricated metal products,,fabricated metal products,332,exact_name,460496.0
+GO,26,Machinery,,machinery,333,exact_name,436727.0
+GO,27,Computer and electronic products,,computer and electronic products,334,exact_name,412590.0
+GO,28,"Electrical equipment, appliances, and components",,electrical equipment appliances and components,335,exact_name,192695.0
+GO,29,"Motor vehicles, bodies and trailers, and parts",,motor vehicles bodies and trailers and parts,3361MV,exact_name,770967.0
+GO,30,Other transportation equipment,,other transportation equipment,3364OT,exact_name,377141.0
+GO,31,Furniture and related products,,furniture and related products,337,exact_name,84609.0
+GO,32,Miscellaneous manufacturing,,miscellaneous manufacturing,339,exact_name,178175.0
+GO,33,Nondurable goods,,nondurable goods,,unmapped,3569661.0
+GO,34,Food and beverage and tobacco products,,food and beverage and tobacco products,311FT,exact_name,1252875.0
+GO,35,Textile mills and textile product mills,,textile mills and textile product mills,313TT,exact_name,46826.0
+GO,36,Apparel and leather and allied products,,apparel and leather and allied products,315AL,exact_name,21882.0
+GO,37,Paper products,,paper products,322,exact_name,218834.0
+GO,38,Printing and related support activities,,printing and related support activities,323,exact_name,84412.0
+GO,39,Petroleum and coal products,,petroleum and coal products,324,exact_name,650631.0
+GO,40,Chemical products,,chemical products,325,exact_name,995824.0
+GO,41,Plastics and rubber products,,plastics and rubber products,326,exact_name,298377.0
+GO,42,Wholesale trade,,wholesale trade,42,exact_name,2939504.0
+GO,43,Retail trade,,retail trade,,unmapped,2834004.0
+GO,44,Motor vehicle and parts dealers,,motor vehicle and parts dealers,441,exact_name,551804.0
+GO,45,Food and beverage stores,,food and beverage stores,445,exact_name,350863.0
+GO,46,General merchandise stores,,general merchandise stores,452,exact_name,308464.0
+GO,47,Other retail,,other retail,4A0,exact_name,1622873.0
+GO,48,Transportation and warehousing,,transportation and warehousing,,unmapped,1821193.0
+GO,49,Air transportation,,air transportation,481,exact_name,329276.0
+GO,50,Rail transportation,,rail transportation,482,exact_name,92458.0
+GO,51,Water transportation,,water transportation,483,exact_name,77558.0
+GO,52,Truck transportation,,truck transportation,484,exact_name,526947.0
+GO,53,Transit and ground passenger transportation,,transit and ground passenger transportation,485,exact_name,178213.0
+GO,54,Pipeline transportation,,pipeline transportation,486,exact_name,73211.0
+GO,55,Other transportation and support activities,,other transportation and support activities,487OS,exact_name,354910.0
+GO,56,Warehousing and storage,,warehousing and storage,493,exact_name,188619.0
+GO,57,Information,,information,,unmapped,2687217.0
+GO,58,"Publishing industries, except internet (includes software)",,publishing industries except internet includes software,511,exact_name,651618.0
+GO,59,Motion picture and sound recording industries,,motion picture and sound recording industries,512,exact_name,206984.0
+GO,60,Broadcasting and telecommunications,,broadcasting and telecommunications,513,exact_name,938563.0
+GO,61,"Data processing, internet publishing, and other information services",,data processing internet publishing and other information services,514,exact_name,890053.0
+GO,62,"Finance, insurance, real estate, rental, and leasing",,finance insurance real estate rental and leasing,,unmapped,10038315.0
+GO,63,Finance and insurance,,finance and insurance,,unmapped,4157288.0
+GO,64,"Federal Reserve banks, credit intermediation, and related activities",,federal reserve banks credit intermediation and related activities,521CI,exact_name,1423895.0
+GO,65,"Securities, commodity contracts, and investments",,securities commodity contracts and investments,523,exact_name,932656.0
+GO,66,Insurance carriers and related activities,,insurance carriers and related activities,524,exact_name,1535999.0
+GO,67,"Funds, trusts, and other financial vehicles",,funds trusts and other financial vehicles,525,exact_name,264739.0
+GO,68,Real estate and rental and leasing,,real estate and rental and leasing,,unmapped,5881026.0
+GO,69,Real estate,,real estate,,unmapped,5210683.0
+GO,70,Housing,,housing,HS,exact_name,3163735.0
+GO,71,Other real estate,,other real estate,ORE,exact_name,2046947.0
+GO,72,Rental and leasing services and lessors of intangible assets,,rental and leasing services and lessors of intangible assets,532RL,exact_name,670344.0
+GO,73,Professional and business services,,professional and business services,,unmapped,5862602.0
+GO,74,"Professional, scientific, and technical services",,professional scientific and technical services,,unmapped,3489498.0
+GO,75,Legal services,,legal services,5411,exact_name,482885.0
+GO,76,Computer systems design and related services,,computer systems design and related services,5415,exact_name,734241.0
+GO,77,"Miscellaneous professional, scientific, and technical services",,miscellaneous professional scientific and technical services,5412OP,exact_name,2272372.0
+GO,78,Management of companies and enterprises,,management of companies and enterprises,55,exact_name,857963.0
+GO,79,Administrative and waste management services,,administrative and waste management services,,unmapped,1515142.0
+GO,80,Administrative and support services,,administrative and support services,561,exact_name,1337604.0
+GO,81,Waste management and remediation services,,waste management and remediation services,562,exact_name,177538.0
+GO,82,"Educational services, health care, and social assistance",,educational services health care and social assistance,,unmapped,4083948.0
+GO,83,Educational services,,educational services,61,exact_name,495757.0
+GO,84,Health care and social assistance,,health care and social assistance,,unmapped,3588192.0
+GO,85,Ambulatory health care services,,ambulatory health care services,621,exact_name,1625950.0
+GO,86,Hospitals,,hospitals,622,exact_name,1260793.0
+GO,87,Nursing and residential care facilities,,nursing and residential care facilities,623,exact_name,347017.0
+GO,88,Social assistance,,social assistance,624,exact_name,354432.0
+GO,89,"Arts, entertainment, recreation, accommodation, and food services",,arts entertainment recreation accommodation and food services,,unmapped,2317192.0
+GO,90,"Arts, entertainment, and recreation",,arts entertainment and recreation,,unmapped,570821.0
+GO,91,"Performing arts, spectator sports, museums, and related activities",,performing arts spectator sports museums and related activities,711AS,exact_name,319602.0
+GO,92,"Amusements, gambling, and recreation industries",,amusements gambling and recreation industries,713,exact_name,251219.0
+GO,93,Accommodation and food services,,accommodation and food services,,unmapped,1746371.0
+GO,94,Accommodation,,accommodation,721,exact_name,384400.0
+GO,95,Food services and drinking places,,food services and drinking places,722,exact_name,1361971.0
+GO,96,"Other services, except government",,other services except government,81,exact_name,1095448.0
+GO,97,Government,Government,government,,context_marker,5427497.0
+GO,98,Federal,Federal,federal,,context_marker,1632153.0
+GO,99,General government,Federal,general government,,unmapped,1521474.0
+GO,100,National defense,Federal,national defense,GFGD,context_override,891867.0
+GO,101,Nondefense,Federal,nondefense,GFGN,context_override,629608.0
+GO,102,Government enterprises,Federal,government enterprises,GFE,context_override,110679.0
+GO,103,State and local,State and local,state and local,,context_marker,3795344.0
+GO,104,General government,State and local,general government,GSLG,context_override,3297076.0
+GO,105,Government enterprises,State and local,government enterprises,GSLE,context_override,498268.0
+VA,9,Gross domestic product,,gross domestic product,,unmapped,29298013.0
+VA,10,Compensation of employees,,compensation of employees,,value_row,15049121.0
+VA,11,Taxes on production and imports less subsidies,,taxes on production and imports less subsidies,,value_row_non_compensation,1860444.0
+VA,12,Gross operating surplus,,gross operating surplus,,value_row_non_compensation,12388448.0
+VA,13,Private industries,,private industries,,unmapped,26001672.0
+VA,14,Compensation of employees,,compensation of employees,,value_row,12463662.0
+VA,15,Taxes on production and imports less subsidies,,taxes on production and imports less subsidies,,value_row_non_compensation,1905894.0
+VA,16,Gross operating surplus,,gross operating surplus,,value_row_non_compensation,11632115.0
+VA,17,"Agriculture, forestry, fishing, and hunting",,agriculture forestry fishing and hunting,,unmapped,269686.0
+VA,18,Compensation of employees,,compensation of employees,,value_row,80082.0
+VA,19,Taxes on production and imports less subsidies,,taxes on production and imports less subsidies,,value_row_non_compensation,8148.0
+VA,20,Gross operating surplus,,gross operating surplus,,value_row_non_compensation,181456.0
+VA,21,Farms,,farms,111CA,exact_name,215830.0
+VA,22,Compensation of employees,,compensation of employees,111CA,value_row,44527.0
+VA,23,Taxes on production and imports less subsidies,,taxes on production and imports less subsidies,,value_row_non_compensation,5548.0
+VA,24,Gross operating surplus,,gross operating surplus,,value_row_non_compensation,165755.0
+VA,25,"Forestry, fishing, and related activities",,forestry fishing and related activities,113FF,exact_name,53856.0
+VA,26,Compensation of employees,,compensation of employees,113FF,value_row,35555.0
+VA,27,Taxes on production and imports less subsidies,,taxes on production and imports less subsidies,,value_row_non_compensation,2600.0
+VA,28,Gross operating surplus,,gross operating surplus,,value_row_non_compensation,15701.0
+VA,29,Mining,,mining,,unmapped,404248.0
+VA,30,Compensation of employees,,compensation of employees,,value_row,92465.0
+VA,31,Taxes on production and imports less subsidies,,taxes on production and imports less subsidies,,value_row_non_compensation,60004.0
+VA,32,Gross operating surplus,,gross operating surplus,,value_row_non_compensation,251778.0
+VA,33,Oil and gas extraction,,oil and gas extraction,211,exact_name,252608.0
+VA,34,Compensation of employees,,compensation of employees,211,value_row,31824.0
+VA,35,Taxes on production and imports less subsidies,,taxes on production and imports less subsidies,,value_row_non_compensation,49110.0
+VA,36,Gross operating surplus,,gross operating surplus,,value_row_non_compensation,171675.0
+VA,37,"Mining, except oil and gas",,mining except oil and gas,212,exact_name,80799.0
+VA,38,Compensation of employees,,compensation of employees,212,value_row,23658.0
+VA,39,Taxes on production and imports less subsidies,,taxes on production and imports less subsidies,,value_row_non_compensation,7977.0
+VA,40,Gross operating surplus,,gross operating surplus,,value_row_non_compensation,49165.0
+VA,41,Support activities for mining,,support activities for mining,213,exact_name,70840.0
+VA,42,Compensation of employees,,compensation of employees,213,value_row,36984.0
+VA,43,Taxes on production and imports less subsidies,,taxes on production and imports less subsidies,,value_row_non_compensation,2917.0
+VA,44,Gross operating surplus,,gross operating surplus,,value_row_non_compensation,30939.0
+VA,45,Utilities,,utilities,22,exact_name,454357.0
+VA,46,Compensation of employees,,compensation of employees,22,value_row,103431.0
+VA,47,Taxes on production and imports less subsidies,,taxes on production and imports less subsidies,,value_row_non_compensation,85222.0
+VA,48,Gross operating surplus,,gross operating surplus,,value_row_non_compensation,265705.0
+VA,49,Construction,,construction,23,exact_name,1305402.0
+VA,50,Compensation of employees,,compensation of employees,23,value_row,799308.0
+VA,51,Taxes on production and imports less subsidies,,taxes on production and imports less subsidies,,value_row_non_compensation,14907.0
+VA,52,Gross operating surplus,,gross operating surplus,,value_row_non_compensation,491187.0
+VA,53,Manufacturing,,manufacturing,,unmapped,2880724.0
+VA,54,Compensation of employees,,compensation of employees,,value_row,1359135.0
+VA,55,Taxes on production and imports less subsidies,,taxes on production and imports less subsidies,,value_row_non_compensation,106009.0
+VA,56,Gross operating surplus,,gross operating surplus,,value_row_non_compensation,1415581.0
+VA,57,Durable goods,,durable goods,,unmapped,1524841.0
+VA,58,Compensation of employees,,compensation of employees,,value_row,893038.0
+VA,59,Taxes on production and imports less subsidies,,taxes on production and imports less subsidies,,value_row_non_compensation,43401.0
+VA,60,Gross operating surplus,,gross operating surplus,,value_row_non_compensation,588402.0
+VA,61,Wood products,,wood products,321,exact_name,60171.0
+VA,62,Compensation of employees,,compensation of employees,321,value_row,32297.0
+VA,63,Taxes on production and imports less subsidies,,taxes on production and imports less subsidies,,value_row_non_compensation,1132.0
+VA,64,Gross operating surplus,,gross operating surplus,,value_row_non_compensation,26742.0
+VA,65,Nonmetallic mineral products,,nonmetallic mineral products,327,exact_name,77516.0
+VA,66,Compensation of employees,,compensation of employees,327,value_row,38942.0
+VA,67,Taxes on production and imports less subsidies,,taxes on production and imports less subsidies,,value_row_non_compensation,2209.0
+VA,68,Gross operating surplus,,gross operating surplus,,value_row_non_compensation,36365.0
+VA,69,Primary metals,,primary metals,331,exact_name,76516.0
+VA,70,Compensation of employees,,compensation of employees,331,value_row,41277.0
+VA,71,Taxes on production and imports less subsidies,,taxes on production and imports less subsidies,,value_row_non_compensation,3553.0
+VA,72,Gross operating surplus,,gross operating surplus,,value_row_non_compensation,31686.0
+VA,73,Fabricated metal products,,fabricated metal products,332,exact_name,190535.0
+VA,74,Compensation of employees,,compensation of employees,332,value_row,128099.0
+VA,75,Taxes on production and imports less subsidies,,taxes on production and imports less subsidies,,value_row_non_compensation,5721.0
+VA,76,Gross operating surplus,,gross operating surplus,,value_row_non_compensation,56715.0
+VA,77,Machinery,,machinery,333,exact_name,208621.0
+VA,78,Compensation of employees,,compensation of employees,333,value_row,120012.0
+VA,79,Taxes on production and imports less subsidies,,taxes on production and imports less subsidies,,value_row_non_compensation,5159.0
+VA,80,Gross operating surplus,,gross operating surplus,,value_row_non_compensation,83450.0
+VA,81,Computer and electronic products,,computer and electronic products,334,exact_name,299783.0
+VA,82,Compensation of employees,,compensation of employees,334,value_row,187376.0
+VA,83,Taxes on production and imports less subsidies,,taxes on production and imports less subsidies,,value_row_non_compensation,11837.0
+VA,84,Gross operating surplus,,gross operating surplus,,value_row_non_compensation,100569.0
+VA,85,"Electrical equipment, appliances, and components",,electrical equipment appliances and components,335,exact_name,80171.0
+VA,86,Compensation of employees,,compensation of employees,335,value_row,47290.0
+VA,87,Taxes on production and imports less subsidies,,taxes on production and imports less subsidies,,value_row_non_compensation,1139.0
+VA,88,Gross operating surplus,,gross operating surplus,,value_row_non_compensation,31742.0
+VA,89,"Motor vehicles, bodies and trailers, and parts",,motor vehicles bodies and trailers and parts,3361MV,exact_name,185854.0
+VA,90,Compensation of employees,,compensation of employees,3361MV,value_row,96593.0
+VA,91,Taxes on production and imports less subsidies,,taxes on production and imports less subsidies,,value_row_non_compensation,5277.0
+VA,92,Gross operating surplus,,gross operating surplus,,value_row_non_compensation,83984.0
+VA,93,Other transportation equipment,,other transportation equipment,3364OT,exact_name,197330.0
+VA,94,Compensation of employees,,compensation of employees,3364OT,value_row,106326.0
+VA,95,Taxes on production and imports less subsidies,,taxes on production and imports less subsidies,,value_row_non_compensation,4107.0
+VA,96,Gross operating surplus,,gross operating surplus,,value_row_non_compensation,86897.0
+VA,97,Furniture and related products,,furniture and related products,337,exact_name,34448.0
+VA,98,Compensation of employees,,compensation of employees,337,value_row,25178.0
+VA,99,Taxes on production and imports less subsidies,,taxes on production and imports less subsidies,,value_row_non_compensation,584.0
+VA,100,Gross operating surplus,,gross operating surplus,,value_row_non_compensation,8686.0
+VA,101,Miscellaneous manufacturing,,miscellaneous manufacturing,339,exact_name,113897.0
+VA,102,Compensation of employees,,compensation of employees,339,value_row,69647.0
+VA,103,Taxes on production and imports less subsidies,,taxes on production and imports less subsidies,,value_row_non_compensation,2683.0
+VA,104,Gross operating surplus,,gross operating surplus,,value_row_non_compensation,41566.0
+VA,105,Nondurable goods,,nondurable goods,,unmapped,1355884.0
+VA,106,Compensation of employees,,compensation of employees,,value_row,466097.0
+VA,107,Taxes on production and imports less subsidies,,taxes on production and imports less subsidies,,value_row_non_compensation,62608.0
+VA,108,Gross operating surplus,,gross operating surplus,,value_row_non_compensation,827179.0
+VA,109,Food and beverage and tobacco products,,food and beverage and tobacco products,311FT,exact_name,360176.0
+VA,110,Compensation of employees,,compensation of employees,311FT,value_row,160356.0
+VA,111,Taxes on production and imports less subsidies,,taxes on production and imports less subsidies,,value_row_non_compensation,23601.0
+VA,112,Gross operating surplus,,gross operating surplus,,value_row_non_compensation,176219.0
+VA,113,Textile mills and textile product mills,,textile mills and textile product mills,313TT,exact_name,16316.0
+VA,114,Compensation of employees,,compensation of employees,313TT,value_row,12641.0
+VA,115,Taxes on production and imports less subsidies,,taxes on production and imports less subsidies,,value_row_non_compensation,810.0
+VA,116,Gross operating surplus,,gross operating surplus,,value_row_non_compensation,2865.0
+VA,117,Apparel and leather and allied products,,apparel and leather and allied products,315AL,exact_name,12453.0
+VA,118,Compensation of employees,,compensation of employees,315AL,value_row,7740.0
+VA,119,Taxes on production and imports less subsidies,,taxes on production and imports less subsidies,,value_row_non_compensation,403.0
+VA,120,Gross operating surplus,,gross operating surplus,,value_row_non_compensation,4310.0
+VA,121,Paper products,,paper products,322,exact_name,74433.0
+VA,122,Compensation of employees,,compensation of employees,322,value_row,36515.0
+VA,123,Taxes on production and imports less subsidies,,taxes on production and imports less subsidies,,value_row_non_compensation,2505.0
+VA,124,Gross operating surplus,,gross operating surplus,,value_row_non_compensation,35413.0
+VA,125,Printing and related support activities,,printing and related support activities,323,exact_name,41301.0
+VA,126,Compensation of employees,,compensation of employees,323,value_row,26845.0
+VA,127,Taxes on production and imports less subsidies,,taxes on production and imports less subsidies,,value_row_non_compensation,1058.0
+VA,128,Gross operating surplus,,gross operating surplus,,value_row_non_compensation,13399.0
+VA,129,Petroleum and coal products,,petroleum and coal products,324,exact_name,195712.0
+VA,130,Compensation of employees,,compensation of employees,324,value_row,22688.0
+VA,131,Taxes on production and imports less subsidies,,taxes on production and imports less subsidies,,value_row_non_compensation,6274.0
+VA,132,Gross operating surplus,,gross operating surplus,,value_row_non_compensation,166750.0
+VA,133,Chemical products,,chemical products,325,exact_name,554021.0
+VA,134,Compensation of employees,,compensation of employees,325,value_row,136974.0
+VA,135,Taxes on production and imports less subsidies,,taxes on production and imports less subsidies,,value_row_non_compensation,24681.0
+VA,136,Gross operating surplus,,gross operating surplus,,value_row_non_compensation,392366.0
+VA,137,Plastics and rubber products,,plastics and rubber products,326,exact_name,101471.0
+VA,138,Compensation of employees,,compensation of employees,326,value_row,62338.0
+VA,139,Taxes on production and imports less subsidies,,taxes on production and imports less subsidies,,value_row_non_compensation,3276.0
+VA,140,Gross operating surplus,,gross operating surplus,,value_row_non_compensation,35857.0
+VA,141,Wholesale trade,,wholesale trade,42,exact_name,1706289.0
+VA,142,Compensation of employees,,compensation of employees,42,value_row,733047.0
+VA,143,Taxes on production and imports less subsidies,,taxes on production and imports less subsidies,,value_row_non_compensation,328298.0
+VA,144,Gross operating surplus,,gross operating surplus,,value_row_non_compensation,644944.0
+VA,145,Retail trade,,retail trade,,unmapped,1849039.0
+VA,146,Compensation of employees,,compensation of employees,,value_row,846090.0
+VA,147,Taxes on production and imports less subsidies,,taxes on production and imports less subsidies,,value_row_non_compensation,338218.0
+VA,148,Gross operating surplus,,gross operating surplus,,value_row_non_compensation,664731.0
+VA,149,Motor vehicle and parts dealers,,motor vehicle and parts dealers,441,exact_name,356851.0
+VA,150,Compensation of employees,,compensation of employees,441,value_row,172609.0
+VA,151,Taxes on production and imports less subsidies,,taxes on production and imports less subsidies,,value_row_non_compensation,70686.0
+VA,152,Gross operating surplus,,gross operating surplus,,value_row_non_compensation,113557.0
+VA,153,Food and beverage stores,,food and beverage stores,445,exact_name,236132.0
+VA,154,Compensation of employees,,compensation of employees,445,value_row,138881.0
+VA,155,Taxes on production and imports less subsidies,,taxes on production and imports less subsidies,,value_row_non_compensation,37153.0
+VA,156,Gross operating surplus,,gross operating surplus,,value_row_non_compensation,60098.0
+VA,157,General merchandise stores,,general merchandise stores,452,exact_name,224084.0
+VA,158,Compensation of employees,,compensation of employees,452,value_row,126489.0
+VA,159,Taxes on production and imports less subsidies,,taxes on production and imports less subsidies,,value_row_non_compensation,57632.0
+VA,160,Gross operating surplus,,gross operating surplus,,value_row_non_compensation,39963.0
+VA,161,Other retail,,other retail,4A0,exact_name,1031973.0
+VA,162,Compensation of employees,,compensation of employees,4A0,value_row,408112.0
+VA,163,Taxes on production and imports less subsidies,,taxes on production and imports less subsidies,,value_row_non_compensation,172747.0
+VA,164,Gross operating surplus,,gross operating surplus,,value_row_non_compensation,451114.0
+VA,165,Transportation and warehousing,,transportation and warehousing,,unmapped,987302.0
+VA,166,Compensation of employees,,compensation of employees,,value_row,577240.0
+VA,167,Taxes on production and imports less subsidies,,taxes on production and imports less subsidies,,value_row_non_compensation,54055.0
+VA,168,Gross operating surplus,,gross operating surplus,,value_row_non_compensation,356007.0
+VA,169,Air transportation,,air transportation,481,exact_name,175712.0
+VA,170,Compensation of employees,,compensation of employees,481,value_row,88114.0
+VA,171,Taxes on production and imports less subsidies,,taxes on production and imports less subsidies,,value_row_non_compensation,34858.0
+VA,172,Gross operating surplus,,gross operating surplus,,value_row_non_compensation,52740.0
+VA,173,Rail transportation,,rail transportation,482,exact_name,53169.0
+VA,174,Compensation of employees,,compensation of employees,482,value_row,26365.0
+VA,175,Taxes on production and imports less subsidies,,taxes on production and imports less subsidies,,value_row_non_compensation,-1855.0
+VA,176,Gross operating surplus,,gross operating surplus,,value_row_non_compensation,28659.0
+VA,177,Water transportation,,water transportation,483,exact_name,24335.0
+VA,178,Compensation of employees,,compensation of employees,483,value_row,9882.0
+VA,179,Taxes on production and imports less subsidies,,taxes on production and imports less subsidies,,value_row_non_compensation,1529.0
+VA,180,Gross operating surplus,,gross operating surplus,,value_row_non_compensation,12924.0
+VA,181,Truck transportation,,truck transportation,484,exact_name,257356.0
+VA,182,Compensation of employees,,compensation of employees,484,value_row,135191.0
+VA,183,Taxes on production and imports less subsidies,,taxes on production and imports less subsidies,,value_row_non_compensation,6408.0
+VA,184,Gross operating surplus,,gross operating surplus,,value_row_non_compensation,115757.0
+VA,185,Transit and ground passenger transportation,,transit and ground passenger transportation,485,exact_name,83850.0
+VA,186,Compensation of employees,,compensation of employees,485,value_row,37736.0
+VA,187,Taxes on production and imports less subsidies,,taxes on production and imports less subsidies,,value_row_non_compensation,3057.0
+VA,188,Gross operating surplus,,gross operating surplus,,value_row_non_compensation,43057.0
+VA,189,Pipeline transportation,,pipeline transportation,486,exact_name,48501.0
+VA,190,Compensation of employees,,compensation of employees,486,value_row,10719.0
+VA,191,Taxes on production and imports less subsidies,,taxes on production and imports less subsidies,,value_row_non_compensation,4919.0
+VA,192,Gross operating surplus,,gross operating surplus,,value_row_non_compensation,32862.0
+VA,193,Other transportation and support activities,,other transportation and support activities,487OS,exact_name,216231.0
+VA,194,Compensation of employees,,compensation of employees,487OS,value_row,147652.0
+VA,195,Taxes on production and imports less subsidies,,taxes on production and imports less subsidies,,value_row_non_compensation,3695.0
+VA,196,Gross operating surplus,,gross operating surplus,,value_row_non_compensation,64884.0
+VA,197,Warehousing and storage,,warehousing and storage,493,exact_name,128148.0
+VA,198,Compensation of employees,,compensation of employees,493,value_row,121581.0
+VA,199,Taxes on production and imports less subsidies,,taxes on production and imports less subsidies,,value_row_non_compensation,1443.0
+VA,200,Gross operating surplus,,gross operating surplus,,value_row_non_compensation,5124.0
+VA,201,Information,,information,,unmapped,1592692.0
+VA,202,Compensation of employees,,compensation of employees,,value_row,593157.0
+VA,203,Taxes on production and imports less subsidies,,taxes on production and imports less subsidies,,value_row_non_compensation,65934.0
+VA,204,Gross operating surplus,,gross operating surplus,,value_row_non_compensation,933601.0
+VA,205,"Publishing industries, except internet (includes software)",,publishing industries except internet includes software,511,exact_name,442706.0
+VA,206,Compensation of employees,,compensation of employees,511,value_row,184170.0
+VA,207,Taxes on production and imports less subsidies,,taxes on production and imports less subsidies,,value_row_non_compensation,8289.0
+VA,208,Gross operating surplus,,gross operating surplus,,value_row_non_compensation,250247.0
+VA,209,Motion picture and sound recording industries,,motion picture and sound recording industries,512,exact_name,119385.0
+VA,210,Compensation of employees,,compensation of employees,512,value_row,42580.0
+VA,211,Taxes on production and imports less subsidies,,taxes on production and imports less subsidies,,value_row_non_compensation,6792.0
+VA,212,Gross operating surplus,,gross operating surplus,,value_row_non_compensation,70014.0
+VA,213,Broadcasting and telecommunications,,broadcasting and telecommunications,513,exact_name,501545.0
+VA,214,Compensation of employees,,compensation of employees,513,value_row,129892.0
+VA,215,Taxes on production and imports less subsidies,,taxes on production and imports less subsidies,,value_row_non_compensation,42372.0
+VA,216,Gross operating surplus,,gross operating surplus,,value_row_non_compensation,329281.0
+VA,217,"Data processing, internet publishing, and other information services",,data processing internet publishing and other information services,514,exact_name,529056.0
+VA,218,Compensation of employees,,compensation of employees,514,value_row,236515.0
+VA,219,Taxes on production and imports less subsidies,,taxes on production and imports less subsidies,,value_row_non_compensation,8482.0
+VA,220,Gross operating surplus,,gross operating surplus,,value_row_non_compensation,284059.0
+VA,221,"Finance, insurance, real estate, rental, and leasing",,finance insurance real estate rental and leasing,,unmapped,6281555.0
+VA,222,Compensation of employees,,compensation of employees,,value_row,1338953.0
+VA,223,Taxes on production and imports less subsidies,,taxes on production and imports less subsidies,,value_row_non_compensation,483266.0
+VA,224,Gross operating surplus,,gross operating surplus,,value_row_non_compensation,4459335.0
+VA,225,Finance and insurance,,finance and insurance,,unmapped,2229155.0
+VA,226,Compensation of employees,,compensation of employees,,value_row,1115372.0
+VA,227,Taxes on production and imports less subsidies,,taxes on production and imports less subsidies,,value_row_non_compensation,83485.0
+VA,228,Gross operating surplus,,gross operating surplus,,value_row_non_compensation,1030298.0
+VA,229,"Federal Reserve banks, credit intermediation, and related activities",,federal reserve banks credit intermediation and related activities,521CI,exact_name,1013285.0
+VA,230,Compensation of employees,,compensation of employees,521CI,value_row,354009.0
+VA,231,Taxes on production and imports less subsidies,,taxes on production and imports less subsidies,,value_row_non_compensation,26036.0
+VA,232,Gross operating surplus,,gross operating surplus,,value_row_non_compensation,633241.0
+VA,233,"Securities, commodity contracts, and investments",,securities commodity contracts and investments,523,exact_name,396082.0
+VA,234,Compensation of employees,,compensation of employees,523,value_row,364518.0
+VA,235,Taxes on production and imports less subsidies,,taxes on production and imports less subsidies,,value_row_non_compensation,8296.0
+VA,236,Gross operating surplus,,gross operating surplus,,value_row_non_compensation,23268.0
+VA,237,Insurance carriers and related activities,,insurance carriers and related activities,524,exact_name,791806.0
+VA,238,Compensation of employees,,compensation of employees,524,value_row,390088.0
+VA,239,Taxes on production and imports less subsidies,,taxes on production and imports less subsidies,,value_row_non_compensation,48317.0
+VA,240,Gross operating surplus,,gross operating surplus,,value_row_non_compensation,353401.0
+VA,241,"Funds, trusts, and other financial vehicles",,funds trusts and other financial vehicles,525,exact_name,27981.0
+VA,242,Compensation of employees,,compensation of employees,525,value_row,6758.0
+VA,243,Taxes on production and imports less subsidies,,taxes on production and imports less subsidies,,value_row_non_compensation,835.0
+VA,244,Gross operating surplus,,gross operating surplus,,value_row_non_compensation,20388.0
+VA,245,Real estate and rental and leasing,,real estate and rental and leasing,,unmapped,4052400.0
+VA,246,Compensation of employees,,compensation of employees,,value_row,223581.0
+VA,247,Taxes on production and imports less subsidies,,taxes on production and imports less subsidies,,value_row_non_compensation,399782.0
+VA,248,Gross operating surplus,,gross operating surplus,,value_row_non_compensation,3429038.0
+VA,249,Real estate,,real estate,,unmapped,3684230.0
+VA,250,Compensation of employees,,compensation of employees,,value_row,172074.0
+VA,251,Taxes on production and imports less subsidies,,taxes on production and imports less subsidies,,value_row_non_compensation,367940.0
+VA,252,Gross operating surplus,,gross operating surplus,,value_row_non_compensation,3144216.0
+VA,253,Housing,,housing,HS,exact_name,2853988.0
+VA,254,Compensation of employees,,compensation of employees,HS,value_row,28487.0
+VA,255,Taxes on production and imports less subsidies,,taxes on production and imports less subsidies,,value_row_non_compensation,327118.0
+VA,256,Gross operating surplus,,gross operating surplus,,value_row_non_compensation,2498383.0
+VA,257,Other real estate,,other real estate,ORE,exact_name,830242.0
+VA,258,Compensation of employees,,compensation of employees,ORE,value_row,143587.0
+VA,259,Taxes on production and imports less subsidies,,taxes on production and imports less subsidies,,value_row_non_compensation,40822.0
+VA,260,Gross operating surplus,,gross operating surplus,,value_row_non_compensation,645833.0
+VA,261,Rental and leasing services and lessors of intangible assets,,rental and leasing services and lessors of intangible assets,532RL,exact_name,368169.0
+VA,262,Compensation of employees,,compensation of employees,532RL,value_row,51506.0
+VA,263,Taxes on production and imports less subsidies,,taxes on production and imports less subsidies,,value_row_non_compensation,31841.0
+VA,264,Gross operating surplus,,gross operating surplus,,value_row_non_compensation,284822.0
+VA,265,Professional and business services,,professional and business services,,unmapped,3811104.0
+VA,266,Compensation of employees,,compensation of employees,,value_row,2726576.0
+VA,267,Taxes on production and imports less subsidies,,taxes on production and imports less subsidies,,value_row_non_compensation,93608.0
+VA,268,Gross operating surplus,,gross operating surplus,,value_row_non_compensation,990920.0
+VA,269,"Professional, scientific, and technical services",,professional scientific and technical services,,unmapped,2355069.0
+VA,270,Compensation of employees,,compensation of employees,,value_row,1606279.0
+VA,271,Taxes on production and imports less subsidies,,taxes on production and imports less subsidies,,value_row_non_compensation,59386.0
+VA,272,Gross operating surplus,,gross operating surplus,,value_row_non_compensation,689404.0
+VA,273,Legal services,,legal services,5411,exact_name,387719.0
+VA,274,Compensation of employees,,compensation of employees,5411,value_row,188351.0
+VA,275,Taxes on production and imports less subsidies,,taxes on production and imports less subsidies,,value_row_non_compensation,23296.0
+VA,276,Gross operating surplus,,gross operating surplus,,value_row_non_compensation,176072.0
+VA,277,Computer systems design and related services,,computer systems design and related services,5415,exact_name,522249.0
+VA,278,Compensation of employees,,compensation of employees,5415,value_row,445176.0
+VA,279,Taxes on production and imports less subsidies,,taxes on production and imports less subsidies,,value_row_non_compensation,12128.0
+VA,280,Gross operating surplus,,gross operating surplus,,value_row_non_compensation,64945.0
+VA,281,"Miscellaneous professional, scientific, and technical services",,miscellaneous professional scientific and technical services,5412OP,exact_name,1445101.0
+VA,282,Compensation of employees,,compensation of employees,5412OP,value_row,972752.0
+VA,283,Taxes on production and imports less subsidies,,taxes on production and imports less subsidies,,value_row_non_compensation,23961.0
+VA,284,Gross operating surplus,,gross operating surplus,,value_row_non_compensation,448387.0
+VA,285,Management of companies and enterprises,,management of companies and enterprises,55,exact_name,544333.0
+VA,286,Compensation of employees,,compensation of employees,55,value_row,482843.0
+VA,287,Taxes on production and imports less subsidies,,taxes on production and imports less subsidies,,value_row_non_compensation,12879.0
+VA,288,Gross operating surplus,,gross operating surplus,,value_row_non_compensation,48611.0
+VA,289,Administrative and waste management services,,administrative and waste management services,,unmapped,911703.0
+VA,290,Compensation of employees,,compensation of employees,,value_row,637453.0
+VA,291,Taxes on production and imports less subsidies,,taxes on production and imports less subsidies,,value_row_non_compensation,21344.0
+VA,292,Gross operating surplus,,gross operating surplus,,value_row_non_compensation,252905.0
+VA,293,Administrative and support services,,administrative and support services,561,exact_name,823102.0
+VA,294,Compensation of employees,,compensation of employees,561,value_row,587967.0
+VA,295,Taxes on production and imports less subsidies,,taxes on production and imports less subsidies,,value_row_non_compensation,15842.0
+VA,296,Gross operating surplus,,gross operating surplus,,value_row_non_compensation,219292.0
+VA,297,Waste management and remediation services,,waste management and remediation services,562,exact_name,88601.0
+VA,298,Compensation of employees,,compensation of employees,562,value_row,49486.0
+VA,299,Taxes on production and imports less subsidies,,taxes on production and imports less subsidies,,value_row_non_compensation,5501.0
+VA,300,Gross operating surplus,,gross operating surplus,,value_row_non_compensation,33613.0
+VA,301,"Educational services, health care, and social assistance",,educational services health care and social assistance,,unmapped,2544166.0
+VA,302,Compensation of employees,,compensation of employees,,value_row,2039440.0
+VA,303,Taxes on production and imports less subsidies,,taxes on production and imports less subsidies,,value_row_non_compensation,57305.0
+VA,304,Gross operating surplus,,gross operating surplus,,value_row_non_compensation,447422.0
+VA,305,Educational services,,educational services,61,exact_name,334785.0
+VA,306,Compensation of employees,,compensation of employees,61,value_row,268002.0
+VA,307,Taxes on production and imports less subsidies,,taxes on production and imports less subsidies,,value_row_non_compensation,13386.0
+VA,308,Gross operating surplus,,gross operating surplus,,value_row_non_compensation,53397.0
+VA,309,Health care and social assistance,,health care and social assistance,,unmapped,2209381.0
+VA,310,Compensation of employees,,compensation of employees,,value_row,1771438.0
+VA,311,Taxes on production and imports less subsidies,,taxes on production and imports less subsidies,,value_row_non_compensation,43919.0
+VA,312,Gross operating surplus,,gross operating surplus,,value_row_non_compensation,394025.0
+VA,313,Ambulatory health care services,,ambulatory health care services,621,exact_name,1078954.0
+VA,314,Compensation of employees,,compensation of employees,621,value_row,816417.0
+VA,315,Taxes on production and imports less subsidies,,taxes on production and imports less subsidies,,value_row_non_compensation,13314.0
+VA,316,Gross operating surplus,,gross operating surplus,,value_row_non_compensation,249222.0
+VA,317,Hospitals,,hospitals,622,exact_name,691481.0
+VA,318,Compensation of employees,,compensation of employees,622,value_row,561566.0
+VA,319,Taxes on production and imports less subsidies,,taxes on production and imports less subsidies,,value_row_non_compensation,21070.0
+VA,320,Gross operating surplus,,gross operating surplus,,value_row_non_compensation,108844.0
+VA,321,Nursing and residential care facilities,,nursing and residential care facilities,623,exact_name,212314.0
+VA,322,Compensation of employees,,compensation of employees,623,value_row,188682.0
+VA,323,Taxes on production and imports less subsidies,,taxes on production and imports less subsidies,,value_row_non_compensation,9511.0
+VA,324,Gross operating surplus,,gross operating surplus,,value_row_non_compensation,14121.0
+VA,325,Social assistance,,social assistance,624,exact_name,226633.0
+VA,326,Compensation of employees,,compensation of employees,624,value_row,204772.0
+VA,327,Taxes on production and imports less subsidies,,taxes on production and imports less subsidies,,value_row_non_compensation,24.0
+VA,328,Gross operating surplus,,gross operating surplus,,value_row_non_compensation,21837.0
+VA,329,"Arts, entertainment, recreation, accommodation, and food services",,arts entertainment recreation accommodation and food services,,unmapped,1287121.0
+VA,330,Compensation of employees,,compensation of employees,,value_row,737085.0
+VA,331,Taxes on production and imports less subsidies,,taxes on production and imports less subsidies,,value_row_non_compensation,175157.0
+VA,332,Gross operating surplus,,gross operating surplus,,value_row_non_compensation,374880.0
+VA,333,"Arts, entertainment, and recreation",,arts entertainment and recreation,,unmapped,326765.0
+VA,334,Compensation of employees,,compensation of employees,,value_row,170175.0
+VA,335,Taxes on production and imports less subsidies,,taxes on production and imports less subsidies,,value_row_non_compensation,38879.0
+VA,336,Gross operating surplus,,gross operating surplus,,value_row_non_compensation,117712.0
+VA,337,"Performing arts, spectator sports, museums, and related activities",,performing arts spectator sports museums and related activities,711AS,exact_name,190761.0
+VA,338,Compensation of employees,,compensation of employees,711AS,value_row,88859.0
+VA,339,Taxes on production and imports less subsidies,,taxes on production and imports less subsidies,,value_row_non_compensation,10595.0
+VA,340,Gross operating surplus,,gross operating surplus,,value_row_non_compensation,91307.0
+VA,341,"Amusements, gambling, and recreation industries",,amusements gambling and recreation industries,713,exact_name,136004.0
+VA,342,Compensation of employees,,compensation of employees,713,value_row,81316.0
+VA,343,Taxes on production and imports less subsidies,,taxes on production and imports less subsidies,,value_row_non_compensation,28284.0
+VA,344,Gross operating surplus,,gross operating surplus,,value_row_non_compensation,26404.0
+VA,345,Accommodation and food services,,accommodation and food services,,unmapped,960356.0
+VA,346,Compensation of employees,,compensation of employees,,value_row,566910.0
+VA,347,Taxes on production and imports less subsidies,,taxes on production and imports less subsidies,,value_row_non_compensation,136278.0
+VA,348,Gross operating surplus,,gross operating surplus,,value_row_non_compensation,257168.0
+VA,349,Accommodation,,accommodation,721,exact_name,257248.0
+VA,350,Compensation of employees,,compensation of employees,721,value_row,108160.0
+VA,351,Taxes on production and imports less subsidies,,taxes on production and imports less subsidies,,value_row_non_compensation,47232.0
+VA,352,Gross operating surplus,,gross operating surplus,,value_row_non_compensation,101857.0
+VA,353,Food services and drinking places,,food services and drinking places,722,exact_name,703108.0
+VA,354,Compensation of employees,,compensation of employees,722,value_row,458750.0
+VA,355,Taxes on production and imports less subsidies,,taxes on production and imports less subsidies,,value_row_non_compensation,89045.0
+VA,356,Gross operating surplus,,gross operating surplus,,value_row_non_compensation,155312.0
+VA,357,"Other services, except government",,other services except government,81,exact_name,627985.0
+VA,358,Compensation of employees,,compensation of employees,81,value_row,437654.0
+VA,359,Taxes on production and imports less subsidies,,taxes on production and imports less subsidies,,value_row_non_compensation,35764.0
+VA,360,Gross operating surplus,,gross operating surplus,,value_row_non_compensation,154567.0
+VA,361,Government,Government,government,,context_marker,3296342.0
+VA,362,Compensation of employees,Government,compensation of employees,,value_row,2585459.0
+VA,363,Taxes on production and imports less subsidies,Government,taxes on production and imports less subsidies,,value_row_non_compensation,-45450.0
+VA,364,Gross operating surplus,Government,gross operating surplus,,value_row_non_compensation,756333.0
+VA,365,Federal,Federal,federal,,context_marker,1064857.0
+VA,366,Compensation of employees,Federal,compensation of employees,,value_row,680171.0
+VA,367,Taxes on production and imports less subsidies,Federal,taxes on production and imports less subsidies,,value_row_non_compensation,-6847.0
+VA,368,Gross operating surplus,Federal,gross operating surplus,,value_row_non_compensation,391533.0
+VA,369,General government,Federal,general government,,unmapped,986778.0
+VA,370,Compensation of employees,Federal,compensation of employees,,value_row,607449.0
+VA,371,Taxes on production and imports less subsidies,Federal,taxes on production and imports less subsidies,,value_row_non_compensation,
+VA,372,Gross operating surplus,Federal,gross operating surplus,,value_row_non_compensation,379329.0
+VA,373,National defense,Federal,national defense,GFGD,context_override,549405.0
+VA,374,Compensation of employees,Federal,compensation of employees,GFGD,value_row,339732.0
+VA,375,Taxes on production and imports less subsidies,Federal,taxes on production and imports less subsidies,,value_row_non_compensation,
+VA,376,Gross operating surplus,Federal,gross operating surplus,,value_row_non_compensation,209673.0
+VA,377,Nondefense,Federal,nondefense,GFGN,context_override,437373.0
+VA,378,Compensation of employees,Federal,compensation of employees,GFGN,value_row,267716.0
+VA,379,Taxes on production and imports less subsidies,Federal,taxes on production and imports less subsidies,,value_row_non_compensation,
+VA,380,Gross operating surplus,Federal,gross operating surplus,,value_row_non_compensation,169656.0
+VA,381,Government enterprises,Federal,government enterprises,GFE,context_override,78079.0
+VA,382,Compensation of employees,Federal,compensation of employees,GFE,value_row,72723.0
+VA,383,Taxes on production and imports less subsidies,Federal,taxes on production and imports less subsidies,,value_row_non_compensation,-6847.0
+VA,384,Gross operating surplus,Federal,gross operating surplus,,value_row_non_compensation,12204.0
+VA,385,State and local,State and local,state and local,,context_marker,2231485.0
+VA,386,Compensation of employees,State and local,compensation of employees,,value_row,1905288.0
+VA,387,Taxes on production and imports less subsidies,State and local,taxes on production and imports less subsidies,,value_row_non_compensation,-38603.0
+VA,388,Gross operating surplus,State and local,gross operating surplus,,value_row_non_compensation,364800.0
+VA,389,General government,State and local,general government,GSLG,context_override,2073333.0
+VA,390,Compensation of employees,State and local,compensation of employees,GSLG,value_row,1760774.0
+VA,391,Taxes on production and imports less subsidies,State and local,taxes on production and imports less subsidies,,value_row_non_compensation,
+VA,392,Gross operating surplus,State and local,gross operating surplus,,value_row_non_compensation,312559.0
+VA,393,Government enterprises,State and local,government enterprises,GSLE,context_override,158152.0
+VA,394,Compensation of employees,State and local,compensation of employees,GSLE,value_row,144514.0
+VA,395,Taxes on production and imports less subsidies,State and local,taxes on production and imports less subsidies,,value_row_non_compensation,-38603.0
+VA,396,Gross operating surplus,State and local,gross operating surplus,,value_row_non_compensation,52241.0

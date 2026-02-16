@@ -1,0 +1,420 @@
+naics_code,mapped_bea_sector,resolution_method,candidate_lookup_basis,candidate_bea_sectors,candidate_count,employment,industry_title
+620000,621,manual_override,prefix:62,621|622|623|624,4,23676.4,Healthcare and social assistance
+44-450,441,manual_override,prefix:44,441|445|4A0,3,15518.3,Retail trade
+610000,61,prefix:61_unique,prefix:61,61,1,14677.5,"Educational services; state, local, and private"
+611000,61,prefix:611_unique,prefix:611,61,1,14677.5,"Educational services; state, local, and private"
+720000,721,manual_override,prefix:72,721|722,2,14184.0,Accommodation and food services
+31-330,311FT,manual_override,prefix:31,311FT|313TT|315AL,3,12812.5,Manufacturing
+722000,722,prefix:722_unique,prefix:722,722,1,12237.0,Food services and drinking places
+900000,,unresolved,no_match,,0,11452.4,"Government, excluding state and local education and hospitals"
+540000,5411,manual_override,prefix:54,5411|5412OP|5415,3,10802.1,"Professional, scientific, and technical services"
+541000,5411,manual_override,prefix:541,5411|5412OP|5415,3,10802.1,"Professional, scientific, and technical services"
+6110Y0,61,prefix:611_unique,prefix:611,61,1,10718.3,Educational services; state and local
+560000,561,manual_override,prefix:56,561|562,2,8951.8,Administrative and support and waste management and remediation services
+621000,621,prefix:621_unique,prefix:621,621,1,8765.5,Ambulatory healthcare services
+9992-3,,unresolved,no_match,,0,8447.4,"State and local government, excluding education and hospitals"
+561000,561,prefix:561_unique,prefix:561,561,1,8423.4,Administrative and support services
+230000,23,prefix:23_unique,prefix:23,23,1,8205.8,Construction
+61110L,61,prefix:6111_unique,prefix:6111,61,1,7596.3,Elementary and secondary schools; local
+4445R0,4A0,prefix:444_unique,prefix:444,4A0,1,6952.0,"All other retail trade (444, 449, 456-9)"
+622000,622,prefix:622_unique,prefix:622,622,1,6697.4,"Hospitals; state, local, and private"
+520000,521CI,manual_override,prefix:52,521CI|523|524|525,4,6688.0,Finance and insurance
+48-490,481,manual_override,prefix:48,481|482|483|484|485|486|487OS,7,6647.3,Transportation and warehousing
+810000,81,prefix:81_unique,prefix:81,81,1,6596.1,Other services (except public administration)
+420000,42,prefix:42_unique,prefix:42,42,1,6130.3,Wholesale trade
+999300,,unresolved,no_match,,0,6079.5,"Local government, excluding education and hospitals"
+6220P0,622,prefix:622_unique,prefix:622,622,1,5539.6,Hospitals; private
+722511,722,exact_unique,exact,722,1,5368.400000000001,Full-service restaurants
+238000,23,prefix:23_unique,prefix:23,23,1,5195.6,Specialty trade contractors
+62210P,622,prefix:622_unique,prefix:622,622,1,5034.0,General medical and surgical hospitals; private
+624000,624,prefix:624_unique,prefix:624,624,1,4865.6,Social assistance
+6110P0,61,prefix:611_unique,prefix:611,61,1,3950.9,Educational services; private
+423000,42,prefix:423_unique,prefix:423,42,1,3424.2,"Merchant wholesalers, durable goods"
+623000,623,prefix:623_unique,prefix:623,623,1,3294.2,Nursing and residential care facilities
+624100,624,prefix:6241_unique,prefix:6241,624,1,3257.4,Individual and family services
+445000,445,prefix:445_unique,prefix:445,445,1,3220.0,Food and beverage retailers
+455000,452,manual_override,prefix:45,452|4A0,2,3202.2000000000003,General merchandise retailers
+561300,561,prefix:5613_unique,prefix:5613,561,1,3195.0,Employment services
+4450A1,445,prefix:445_unique,prefix:445,445,1,3047.8,Grocery and specialty food retailers
+910000,,unresolved,no_match,,0,2993.9,Federal government
+524000,524,prefix:524_unique,prefix:524,524,1,2983.4,Insurance carriers and related activities
+6110Y1,61,prefix:611_unique,prefix:611,61,1,2973.8,"Junior colleges, colleges, universities, and professional schools; state and local (6112,3)"
+621100,621,prefix:6211_unique,prefix:6211,621,1,2965.9,Offices of physicians
+510000,511,manual_override,prefix:51,511|512|513|514,4,2934.9,Information
+813000,81,prefix:813_unique,prefix:813,81,1,2895.3,"Religious, grantmaking, civic, professional, and similar organizations"
+710000,711AS,manual_override,prefix:71,711AS|713,2,2617.7,"Arts, entertainment, and recreation"
+550000,55,prefix:55_unique,prefix:55,55,1,2593.7,Management of companies and enterprises
+551000,55,prefix:55_unique,prefix:55,55,1,2593.7,Management of companies and enterprises
+521-20,521CI,prefix:521_unique,prefix:521,521CI,1,2582.3,"Monetary authorities - central bank, and credit intermediation and related activities"
+522000,521CI,prefix:522_unique,prefix:522,521CI,1,2561.4,Credit intermediation and related activities
+238200,23,prefix:23_unique,prefix:23,23,1,2548.8,Building equipment contractors
+513-90,511,manual_override,prefix:51,511|512|513|514,4,2531.9,"Publishing, broadcasting, and content providers"
+561320,561,prefix:5613_unique,prefix:5613,561,1,2523.1,Temporary help services
+624120,624,prefix:6241_unique,prefix:6241,624,1,2496.5,Services for the elderly and persons with disabilities
+541500,5415,prefix:5415_unique,prefix:5415,5415,1,2426.6,Computer systems design and related services
+530000,HS,manual_override,prefix:53,532RL|HS|ORE,3,2421.9,Real estate and rental and leasing
+999100,,unresolved,no_match,,0,2392.0,"Federal government, excluding postal service"
+999200,,unresolved,no_match,,0,2370.3,"State government, excluding education and hospitals"
+561700,561,prefix:5617_unique,prefix:5617,561,1,2258.6,Services to buildings and dwellings
+61130S,61,prefix:6113_unique,prefix:6113,61,1,2212.3,"Colleges, universities, and professional schools; state"
+424000,42,prefix:424_unique,prefix:424,42,1,2201.0,"Merchant wholesalers, nondurable goods"
+5220A1,521CI,prefix:522_unique,prefix:522,521CI,1,2054.1,"Credit intermediation and related activities (5221,3)"
+441000,441,prefix:441_unique,prefix:441,441,1,2048.9,Motor vehicle and parts dealers
+721000,721,prefix:721_unique,prefix:721,721,1,1927.5,Accommodation
+721100,721,prefix:721_unique,prefix:721,721,1,1845.7,Traveler accommodation
+493000,493,prefix:493_unique,prefix:493,493,1,1844.6,Warehousing and storage
+236000,23,prefix:23_unique,prefix:23,23,1,1843.3999999999999,Construction of buildings
+541600,5412OP,prefix:5416_unique,prefix:5416,5412OP,1,1833.5,"Management, scientific, and technical consulting services"
+531000,HS,manual_override,prefix:531,HS|ORE,2,1818.1,Real estate
+336000,3361MV,manual_override,prefix:336,3361MV|3364OT,2,1787.3,Transportation equipment manufacturing
+6110P1,61,prefix:611_unique,prefix:611,61,1,1781.5,"Junior colleges, colleges, universities, and professional schools; private (6112,3)"
+311000,311FT,prefix:311_unique,prefix:311,311FT,1,1764.5,Food manufacturing
+713000,713,prefix:713_unique,prefix:713,713,1,1760.8,"Amusement, gambling, and recreation industries"
+61130P,61,prefix:6113_unique,prefix:6113,61,1,1749.1,"Colleges, universities, and professional schools; private"
+621600,621,prefix:6216_unique,prefix:6216,621,1,1745.1999999999998,Home healthcare services
+541300,5412OP,prefix:5413_unique,prefix:5413,5412OP,1,1695.0,"Architectural, engineering, and related services"
+524100,524,prefix:5241_unique,prefix:5241,524,1,1606.4,Insurance carriers
+812000,81,prefix:812_unique,prefix:812,81,1,1577.6,Personal and laundry services
+4230A1,42,prefix:423_unique,prefix:423,42,1,1516.6,"Merchant wholesalers, durable goods (4232,3,5,6,7,9)"
+484000,484,prefix:484_unique,prefix:484,484,1,1511.2,Truck transportation
+459000,452,manual_override,prefix:45,452|4A0,2,1500.8,"Sporting goods, hobby, musical instrument, book, and miscellaneous retailers"
+713900,713,prefix:7139_unique,prefix:7139,713,1,1488.3,Other amusement and recreation industries
+623100,623,prefix:6231_unique,prefix:6231,623,1,1488.2,Nursing care facilities (skilled nursing facilities)
+811000,81,prefix:811_unique,prefix:811,81,1,1459.3999999999999,Repair and maintenance
+332000,332,prefix:332_unique,prefix:332,332,1,1441.0,Fabricated metal product manufacturing
+110000,111CA,manual_override,prefix:11,111CA|113FF,2,1416.3999999999999,"Agriculture, forestry, fishing, and hunting"
+444000,4A0,prefix:444_unique,prefix:444,4A0,1,1391.4,Building material and garden equipment and supplies dealers
+524200,524,prefix:5242_unique,prefix:5242,524,1,1377.1,"Agencies, brokerages, and other insurance related activities"
+238220,23,prefix:23_unique,prefix:23,23,1,1291.6,"Plumbing, heating, and air-conditioning contractors"
+441100,441,prefix:441_unique,prefix:441,441,1,1284.8,Automobile dealers
+621300,621,prefix:6213_unique,prefix:6213,621,1,1227.4,Offices of other health practitioners
+444100,4A0,prefix:444_unique,prefix:444,4A0,1,1205.8,Building material and supplies dealers
+61110P,61,prefix:6111_unique,prefix:6111,61,1,1195.0,Elementary and secondary schools; private
+541100,5411,prefix:5411_unique,prefix:5411,5411,1,1183.4,Legal services
+541330,5412OP,prefix:5413_unique,prefix:5413,5412OP,1,1170.3,Engineering services
+6220Y0,622,prefix:622_unique,prefix:622,622,1,1160.5,Hospitals; state and local
+237000,23,prefix:23_unique,prefix:23,23,1,1150.6,Heavy and civil engineering construction
+541200,5412OP,prefix:5412_unique,prefix:5412,5412OP,1,1130.8,"Accounting, tax preparation, bookkeeping, and payroll services"
+458000,452,manual_override,prefix:45,452|4A0,2,1130.7,"Clothing, clothing accessories, shoe, and jewelry retailers"
+333000,333,prefix:333_unique,prefix:333,333,1,1116.1,Machinery manufacturing
+621400,621,prefix:6214_unique,prefix:6214,621,1,1111.8,Outpatient care centers
+492000,487OS,prefix:492_unique,prefix:492,487OS,1,1090.2,Couriers and messengers
+238210,23,prefix:23_unique,prefix:23,23,1,1090.0,Electrical contractors and other wiring installation contractors
+456000,452,manual_override,prefix:45,452|4A0,2,1083.2,Health and personal care retailers
+456100,452,manual_override,prefix:45,452|4A0,2,1083.2,Health and personal care retailers
+624400,624,prefix:6244_unique,prefix:6244,624,1,1081.7,Child daycare services
+523000,523,prefix:523_unique,prefix:523,523,1,1075.1,"Securities, commodity contracts, and other financial investments and related activities"
+457000,452,manual_override,prefix:45,452|4A0,2,1049.7,Gasoline stations and fuel dealers
+4240A1,42,prefix:424_unique,prefix:424,42,1,1043.5,"Merchant wholesalers, nondurable goods (4244,8)"
+621200,621,prefix:6212_unique,prefix:6212,621,1,1040.7,Offices of dentists
+811100,81,prefix:8111_unique,prefix:8111,81,1,1031.2,Automotive repair and maintenance
+334000,334,prefix:334_unique,prefix:334,334,1,1023.7,Computer and electronic product manufacturing
+524210,524,prefix:5242_unique,prefix:5242,524,1,994.8,Insurance agencies and brokerages
+561600,561,prefix:5616_unique,prefix:5616,561,1,988.6999999999999,Investigation and security services
+238100,23,prefix:23_unique,prefix:23,23,1,987.5,"Foundation, structure, and building exterior contractors"
+623300,623,prefix:6233_unique,prefix:6233,623,1,983.4,Continuing care retirement communities and assisted living facilities for the elderly
+457100,452,manual_override,prefix:45,452|4A0,2,978.8999999999999,Gasoline stations
+6110P2,61,prefix:611_unique,prefix:611,61,1,961.8,Other educational services; private (6114-7)
+236100,23,prefix:23_unique,prefix:23,23,1,931.6,Residential building construction
+541700,5412OP,prefix:5417_unique,prefix:5417,5412OP,1,930.6,Scientific research and development services
+236200,23,prefix:23_unique,prefix:23,23,1,904.3,Nonresidential building construction
+492100,487OS,prefix:492_unique,prefix:492,487OS,1,904.1999999999999,Couriers and express delivery services
+561730,561,prefix:5617_unique,prefix:5617,561,1,895.1999999999999,Landscaping services
+325000,325,prefix:325_unique,prefix:325,325,1,892.4,Chemical manufacturing
+111000,111CA,prefix:111_unique,prefix:111,111CA,1,863.7,Crop production
+487-80,487OS,prefix:487_unique,prefix:487,487OS,1,860.4,Scenic and sightseeing transportation and support activities for transportation
+541900,5412OP,prefix:5419_unique,prefix:5419,5412OP,1,858.6,"Other professional, scientific, and technical services"
+541710,5412OP,prefix:5417_unique,prefix:5417,5412OP,1,857.2,"Research and development in the physical, engineering, and life sciences"
+238300,23,prefix:23_unique,prefix:23,23,1,846.1,Building finishing contractors
+8134-9,81,prefix:8134_unique,prefix:8134,81,1,837.3,"Civic, social, professional, and similar organizations"
+561610,561,prefix:5616_unique,prefix:5616,561,1,835.9,"Investigation, guard, and armored car services"
+458100,452,manual_override,prefix:45,452|4A0,2,834.4,Clothing and clothing accessories retailers
+488000,487OS,prefix:488_unique,prefix:488,487OS,1,829.7,Support activities for transportation
+449000,441,manual_override,prefix:44,441|445|4A0,3,802.1,"Furniture, home furnishings, electronics, and appliance retailers"
+238900,23,prefix:23_unique,prefix:23,23,1,800.6,Other specialty trade contractors
+5136A9,511,manual_override,prefix:51,511|512|513|514,4,787.8,"Miscellaneous information services (5131, 516, 519)"
+3330A1,333,prefix:333_unique,prefix:333,333,1,777.9,"Machinery manufacturing (3331,2,4,9)"
+722300,722,prefix:7223_unique,prefix:7223,722,1,773.4,Special food services
+423800,42,prefix:4238_unique,prefix:4238,42,1,771.3,"Machinery, equipment, and supplies merchant wholesalers"
+812100,81,prefix:8121_unique,prefix:8121,81,1,759.2,Personal care services
+423400,42,prefix:4234_unique,prefix:4234,42,1,742.4,Professional and commercial equipment and supplies merchant wholesalers
+326000,326,prefix:326_unique,prefix:326,326,1,722.8,Plastics and rubber products manufacturing
+456110,452,manual_override,prefix:45,452|4A0,2,706.1,Pharmacies and drug retailers
+62210L,622,prefix:622_unique,prefix:622,622,1,697.1,General medical and surgical hospitals; local
+524120,524,prefix:52412_unique,prefix:52412,524,1,671.2,"Direct insurance (except life, health, and medical) carriers"
+561400,561,prefix:5614_unique,prefix:5614,561,1,670.7,Business support services
+623200,623,prefix:6232_unique,prefix:6232,623,1,660.3,"Residential intellectual and developmental disability, mental health, and substance abuse facilities"
+814000,81,prefix:814_unique,prefix:814,81,1,650.3000000000001,Private households
+713940,713,prefix:7139_unique,prefix:7139,713,1,647.8,Fitness and recreational sports centers
+513200,511,manual_override,prefix:51,511|512|513|514,4,638.1,Software publishers
+517000,513,prefix:517_unique,prefix:517,513,1,617.5,Telecommunications
+339000,339,prefix:339_unique,prefix:339,339,1,612.6,Miscellaneous manufacturing
+524114,524,exact_unique,exact,524,1,609.7,Direct health and medical insurance carriers
+491000,GFE,prefix:491_unique,prefix:491,GFE,1,604.8,Postal service
+237100,23,prefix:23_unique,prefix:23,23,1,599.3000000000001,Utility system construction
+441300,441,prefix:441_unique,prefix:441,441,1,589.5,"Automotive parts, accessories, and tire retailers"
+220000,22,prefix:22_unique,prefix:22,22,1,587.8,Utilities
+221000,22,prefix:221_unique,prefix:221,22,1,587.8,Utilities
+326100,326,prefix:3261_unique,prefix:3261,326,1,587.1,Plastics product manufacturing
+210000,211,manual_override,prefix:21,211|212|213,3,580.0,"Mining, quarrying, and oil and gas extraction"
+561100,561,prefix:5611_unique,prefix:5611,561,1,578.2,Office administrative services
+711000,711AS,prefix:711_unique,prefix:711,711AS,1,576.7,"Performing arts, spectator sports, and related industries"
+532000,532RL,prefix:532_unique,prefix:532,532RL,1,566.7,Rental and leasing services
+481000,481,prefix:481_unique,prefix:481,481,1,559.2,Air transportation
+336400,3364OT,prefix:3364_unique,prefix:3364,3364OT,1,556.3,Aerospace product and parts manufacturing
+311600,311FT,prefix:3116_unique,prefix:3116,311FT,1,554.6,Animal slaughtering and processing
+336300,3361MV,prefix:3363_unique,prefix:3363,3361MV,1,551.1,Motor vehicle parts manufacturing
+61160P,61,prefix:6116_unique,prefix:6116,61,1,542.4,Other schools and instruction; private
+4240A3,42,prefix:424_unique,prefix:424,42,1,534.2,"Merchant wholesalers, nondurable goods (4241,7,9)"
+6242-3,624,prefix:6242_unique,prefix:6242,624,1,512.8,"Community food and housing, emergency and other relief services, and vocational rehabilitation services"
+3320A2,332,prefix:332_unique,prefix:332,332,1,509.7,"Fabricated metal product manufacturing (3323,4)"
+562000,562,prefix:562_unique,prefix:562,562,1,505.6,Waste management and remediation services
+522200,521CI,prefix:5222_unique,prefix:5222,521CI,1,503.1,Nondepository credit intermediation
+481100,481,prefix:481_unique,prefix:481,481,1,494.6,Scheduled air transportation
+541800,5412OP,prefix:5418_unique,prefix:5418,5412OP,1,494.3,"Advertising, public relations, and related services"
+621340,621,prefix:6213_unique,prefix:6213,621,1,488.2,"Offices of physical, occupational and speech therapists, and audiologists"
+459900,452,manual_override,prefix:45,452|4A0,2,480.0,Other miscellaneous retailers
+8132-3,81,prefix:8132_unique,prefix:8132,81,1,478.7,Grantmaking and giving services and social advocacy organizations
+518000,514,prefix:518_unique,prefix:518,514,1,474.8,"Computing infrastructure providers, data processing, web hosting, and related services"
+813900,81,prefix:8139_unique,prefix:8139,81,1,473.7,"Business, professional, labor, political, and similar organizations"
+485000,485,prefix:485_unique,prefix:485,485,1,469.2,Transit and ground passenger transportation
+3320A1,332,prefix:332_unique,prefix:332,332,1,465.8,"Fabricated metal product manufacturing (3321,2,5,6,9)"
+541940,5412OP,prefix:54194_unique,prefix:54194,5412OP,1,464.7,Veterinary services
+425000,42,prefix:425_unique,prefix:425,42,1,458.7,Wholesale trade agents and brokers
+112000,111CA,prefix:112_unique,prefix:112,111CA,1,442.7,Animal production and aquaculture
+811110,81,prefix:8111_unique,prefix:8111,81,1,439.1,Automotive mechanical and electrical repair and maintenance
+327000,327,prefix:327_unique,prefix:327,327,1,419.6,Nonmetallic mineral product manufacturing
+722400,722,prefix:7224_unique,prefix:7224,722,1,417.9,Drinking places (alcoholic beverages)
+321000,321,prefix:321_unique,prefix:321,321,1,414.7,Wood product manufacturing
+221100,22,prefix:2211_unique,prefix:2211,22,1,410.9,"Electric power generation, transmission and distribution"
+334500,334,prefix:3345_unique,prefix:3345,334,1,408.5,"Navigational, measuring, electromedical, and control instruments manufacturing"
+812900,81,prefix:8129_unique,prefix:8129,81,1,408.09999999999997,Other personal services
+335000,335,prefix:335_unique,prefix:335,335,1,407.0,"Electrical equipment, appliance, and component manufacturing"
+449100,441,manual_override,prefix:44,441|445|4A0,3,406.9,Furniture and home furnishings retailers
+4240A2,42,prefix:424_unique,prefix:424,42,1,401.6,"Merchant wholesalers, nondurable goods (4242,6)"
+4590A1,452,manual_override,prefix:45,452|4A0,2,401.5,Miscellaneous store retailers (4594 and 4595 only)
+61120L,61,prefix:6112_unique,prefix:6112,61,1,397.5,Junior colleges; local
+623210,623,prefix:6232_unique,prefix:6232,623,1,394.59999999999997,Residential intellectual and developmental disability facilities
+449200,441,manual_override,prefix:44,441|445|4A0,3,393.4,Electronics and appliance retailers
+512000,512,prefix:512_unique,prefix:512,512,1,392.1,Motion picture and sound recording industries
+334400,334,prefix:3344_unique,prefix:3344,334,1,388.7,Semiconductor and other electronic component manufacturing
+524290,524,prefix:5242_unique,prefix:5242,524,1,378.2,Other insurance related activities
+423100,42,prefix:4231_unique,prefix:4231,42,1,377.8,Motor vehicle and motor vehicle parts and supplies merchant wholesalers
+237300,23,prefix:23_unique,prefix:23,23,1,374.1,"Highway, street, and bridge construction"
+331000,331,prefix:331_unique,prefix:331,331,1,371.1,Primary metal manufacturing
+512100,512,prefix:5121_unique,prefix:5121,512,1,369.40000000000003,Motion picture and video industries
+3250A1,325,prefix:325_unique,prefix:325,325,1,365.3,"Chemical manufacturing (3251,2,3,9)"
+813400,81,prefix:8134_unique,prefix:8134,81,1,359.4,Civic and social organizations
+522290,521CI,prefix:5222_unique,prefix:5222,521CI,1,357.7,Other nondepository credit intermediation
+323000,323,prefix:323_unique,prefix:323,323,1,355.1,Printing and related support activities
+5320A1,532RL,prefix:532_unique,prefix:532,532RL,1,354.6,"Rental and leasing services (5322,3,4)"
+621900,621,prefix:6219_unique,prefix:6219,621,1,353.5,Other ambulatory healthcare services
+322000,322,prefix:322_unique,prefix:322,322,1,350.6,Paper manufacturing
+311800,311FT,prefix:3118_unique,prefix:3118,311FT,1,348.3,Bakeries and tortilla manufacturing
+325400,325,prefix:3254_unique,prefix:3254,325,1,347.8,Pharmaceutical and medicine manufacturing
+337000,337,prefix:337_unique,prefix:337,337,1,341.0,Furniture and related product manufacturing
+312000,311FT,prefix:312_unique,prefix:312,311FT,1,340.3,Beverage and tobacco product manufacturing
+516000,511,manual_override,prefix:51,511|512|513|514,4,335.7,Broadcasting and Content Providers
+332700,332,prefix:3327_unique,prefix:3327,332,1,331.5,"Machine shops; turned product; and screw, nut, and bolt manufacturing"
+312100,311FT,prefix:3121_unique,prefix:3121,311FT,1,330.1,Beverage manufacturing
+339100,339,prefix:3391_unique,prefix:3391,339,1,326.6,Medical equipment and supplies manufacturing
+3370A1,337,prefix:337_unique,prefix:337,337,1,313.6,"Furniture and related product manufacturing (3371,2)"
+621420,621,prefix:6214_unique,prefix:6214,621,1,311.6,Outpatient mental health and substance abuse centers
+62230P,622,prefix:622_unique,prefix:622,622,1,311.4,Specialty (except psychiatric and substance abuse) hospitals; private
+561900,561,prefix:5619_unique,prefix:5619,561,1,310.1,Other support services
+621500,621,prefix:6215_unique,prefix:6215,621,1,306.40000000000003,Medical and diagnostic laboratories
+459110,452,manual_override,prefix:45,452|4A0,2,295.90000000000003,Sporting goods retailers
+336100,3361MV,prefix:3361_unique,prefix:3361,3361MV,1,294.7,Motor vehicle manufacturing
+811120,81,prefix:8111_unique,prefix:8111,81,1,294.7,"Automotive body, paint, interior, and glass repair"
+62210S,622,prefix:622_unique,prefix:622,622,1,293.59999999999997,General medical and surgical hospitals; state
+811190,81,prefix:8111_unique,prefix:8111,81,1,291.7,Other automotive repair and maintenance
+339900,339,prefix:3399_unique,prefix:3399,339,1,282.7,Other miscellaneous manufacturing
+624300,624,prefix:6243_unique,prefix:6243,624,1,280.2,Vocational rehabilitation services
+813300,81,prefix:8133_unique,prefix:8133,81,1,274.8,Social advocacy organizations
+322200,322,prefix:3222_unique,prefix:3222,322,1,268.0,Converted paper product manufacturing
+513100,511,manual_override,prefix:51,511|512|513|514,4,267.6,"Newspaper, Periodical, Book, and Directory Publishers"
+488100,487OS,prefix:488_unique,prefix:488,487OS,1,267.0,Support activities for air transportation
+213000,213,prefix:213_unique,prefix:213,213,1,265.3,Support activities for mining
+623220,623,prefix:6232_unique,prefix:6232,623,1,262.0,Residential mental health and substance abuse facilities
+488500,487OS,prefix:488_unique,prefix:488,487OS,1,261.2,Freight transportation arrangement
+812300,81,prefix:8123_unique,prefix:8123,81,1,260.6,Drycleaning and laundry services
+311900,311FT,prefix:3119_unique,prefix:3119,311FT,1,259.5,Other food manufacturing
+332710,332,prefix:33271_unique,prefix:33271,332,1,257.0,Machine shops
+238110,23,prefix:23_unique,prefix:23,23,1,255.0,Poured concrete foundation and structure contractors
+61120S,61,prefix:6112_unique,prefix:6112,61,1,254.4,Junior colleges; state
+721120,721,prefix:721_unique,prefix:721,721,1,250.79999999999998,Casino hotels
+238160,23,prefix:23_unique,prefix:23,23,1,247.4,Roofing contractors
+238310,23,prefix:23_unique,prefix:23,23,1,244.79999999999998,Drywall and insulation contractors
+621330,621,prefix:6213_unique,prefix:6213,621,1,243.9,Offices of mental health practitioners (except physicians)
+321900,321,prefix:3219_unique,prefix:3219,321,1,242.5,Other wood product manufacturing
+811300,81,prefix:8113_unique,prefix:8113,81,1,238.8,Commercial and industrial machinery and equipment (except automotive and electronic) repair and maintenance
+237130,23,prefix:23_unique,prefix:23,23,1,236.3,Power and communication line and related structures construction
+624200,624,prefix:6242_unique,prefix:6242,624,1,230.1,"Community food and housing, and emergency and other relief services"
+713100,713,prefix:7131_unique,prefix:7131,713,1,223.20000000000002,Amusement parks and arcades
+516210,511,manual_override,prefix:51,511|512|513|514,4,217.7,"Media streaming distribution services, social networks, and other media networks and content providers"
+562100,562,prefix:562_unique,prefix:562,562,1,213.0,Waste collection
+532100,532RL,prefix:5321_unique,prefix:5321,532RL,1,211.7,Automotive equipment rental and leasing
+238320,23,prefix:23_unique,prefix:23,23,1,207.89999999999998,Painting and wall covering contractors
+7113-4,711AS,prefix:7113_unique,prefix:7113,711AS,1,202.6,"Promoters of performing arts and sports, and agents for public figures"
+485400,485,prefix:485_unique,prefix:485,485,1,200.1,School and employee bus transportation
+813200,81,prefix:8132_unique,prefix:8132,81,1,197.1,Grantmaking and giving services
+61170P,61,prefix:6117_unique,prefix:6117,61,1,192.8,Educational support services; private
+212000,212,prefix:212_unique,prefix:212,212,1,189.6,Mining (except oil and gas)
+492200,487OS,prefix:492_unique,prefix:492,487OS,1,185.7,Local messengers and local delivery
+444200,4A0,prefix:444_unique,prefix:444,4A0,1,184.1,Lawn and garden equipment and supplies retailers
+562900,562,prefix:562_unique,prefix:562,562,1,182.6,Remediation and other waste management services
+621990,621,prefix:6219_unique,prefix:6219,621,1,181.5,All other ambulatory healthcare services
+621390,621,prefix:6213_unique,prefix:6213,621,1,181.2,Offices of all other health practitioners
+711300,711AS,prefix:7113_unique,prefix:7113,711AS,1,180.2,"Promoters of performing arts, sports, and similar events"
+519000,514,prefix:519_unique,prefix:519,514,1,179.9,"Web search portals, libraries, archives, and other information services"
+3250A2,325,prefix:325_unique,prefix:325,325,1,177.1,"Chemical manufacturing (3255,6)"
+561500,561,prefix:5615_unique,prefix:5615,561,1,175.79999999999998,Travel arrangement and reservation services
+712000,711AS,prefix:712_unique,prefix:712,711AS,1,175.20000000000002,"Museums, historical sites, and similar institutions"
+541380,5412OP,prefix:5413_unique,prefix:5413,5412OP,1,175.2,Testing laboratories and services
+561200,561,prefix:5612_unique,prefix:5612,561,1,173.8,Facilities support services
+311400,311FT,prefix:3114_unique,prefix:3114,311FT,1,171.3,Fruit and vegetable preserving and specialty food manufacturing
+445300,445,prefix:445_unique,prefix:445,445,1,169.70000000000002,"Beer, wine, and liquor retailers"
+711200,711AS,prefix:7112_unique,prefix:7112,711AS,1,169.3,Spectator sports
+458200,452,manual_override,prefix:45,452|4A0,2,168.7,Shoe retailers
+441200,441,prefix:441_unique,prefix:441,441,1,167.8,Other motor vehicle dealers
+311500,311FT,prefix:3115_unique,prefix:3115,311FT,1,165.7,Dairy product manufacturing
+621910,621,prefix:6219_unique,prefix:6219,621,1,165.4,Ambulance services
+335900,335,prefix:3359_unique,prefix:3359,335,1,163.2,Other electrical equipment and component manufacturing
+62220P,622,prefix:622_unique,prefix:622,622,1,162.6,Psychiatric and substance abuse hospitals; private
+336200,3361MV,prefix:3362_unique,prefix:3362,3361MV,1,162.1,Motor vehicle body and trailer manufacturing
+623900,623,prefix:6239_unique,prefix:6239,623,1,161.6,Other residential care facilities
+238290,23,prefix:23_unique,prefix:23,23,1,160.1,Other building equipment contractors
+221110,22,prefix:2211_unique,prefix:2211,22,1,155.3,Electric power generation
+333500,333,prefix:3335_unique,prefix:3335,333,1,155.2,Metalworking machinery manufacturing
+621320,621,prefix:6213_unique,prefix:6213,621,1,153.9,Offices of optometrists
+482000,482,prefix:482_unique,prefix:482,482,1,152.5,Rail transportation
+561620,561,prefix:5616_unique,prefix:5616,561,1,152.4,Security systems services
+561710,561,prefix:5617_unique,prefix:5617,561,1,151.6,Exterminating and pest control services
+335300,335,prefix:3353_unique,prefix:3353,335,1,151.1,Electrical equipment manufacturing
+238140,23,prefix:23_unique,prefix:23,23,1,144.7,Masonry contractors
+621310,621,prefix:6213_unique,prefix:6213,621,1,144.5,Offices of chiropractors
+541400,5412OP,prefix:5414_unique,prefix:5414,5412OP,1,142.9,Specialized design services
+711100,711AS,prefix:7111_unique,prefix:7111,711AS,1,140.5,Performing arts companies
+424300,42,prefix:4243_unique,prefix:4243,42,1,139.7,"Apparel, piece goods, and notions merchant wholesalers"
+336600,3364OT,prefix:3366_unique,prefix:3366,3364OT,1,137.4,Ship and boat building
+812200,81,prefix:8122_unique,prefix:8122,81,1,135.0,Death care services
+237900,23,prefix:23_unique,prefix:23,23,1,134.4,Other heavy and civil engineering construction
+326200,326,prefix:3262_unique,prefix:3262,326,1,131.1,Rubber product manufacturing
+332800,332,prefix:3328_unique,prefix:3328,332,1,127.3,"Coating, engraving, heat treating, and allied activities"
+61150P,61,prefix:6115_unique,prefix:6115,61,1,124.4,Technical and trade schools; private
+458300,452,manual_override,prefix:45,452|4A0,2,122.8,"Jewelry, luggage, and leather goods retailers"
+713200,713,prefix:7132_unique,prefix:7132,713,1,120.9,Gambling industries (except casino hotels)
+211000,211,prefix:211_unique,prefix:211,211,1,119.7,Oil and gas extraction
+512130,512,prefix:5121_unique,prefix:5121,512,1,117.1,Motion picture and video exhibition
+516100,511,manual_override,prefix:51,511|512|513|514,4,116.2,Radio and Television Broadcasting Stations
+423820,42,prefix:4238_unique,prefix:4238,42,1,113.89999999999999,Farm and garden machinery and equipment merchant wholesalers
+221200,22,prefix:2212_unique,prefix:2212,22,1,112.8,Natural gas distribution
+488400,487OS,prefix:488_unique,prefix:488,487OS,1,112.5,Support activities for road transportation
+62220S,622,prefix:622_unique,prefix:622,622,1,112.4,Psychiatric and substance abuse hospitals; state
+334100,334,prefix:3341_unique,prefix:3341,334,1,109.4,Computer and peripheral equipment manufacturing
+485900,485,prefix:485_unique,prefix:485,485,1,108.30000000000001,Other transit and ground passenger transportation
+115000,113FF,prefix:115_unique,prefix:115,113FF,1,105.8,Support activities for agriculture and forestry
+324000,324,prefix:324_unique,prefix:324,324,1,105.7,Petroleum and coal products manufacturing
+331500,331,prefix:3315_unique,prefix:3315,331,1,105.1,Foundries
+813930,81,prefix:8139_unique,prefix:8139,81,1,104.8,Labor unions and similar labor organizations
+562200,562,prefix:562_unique,prefix:562,562,1,102.8,Waste treatment and disposal
+212300,212,prefix:2123_unique,prefix:2123,212,1,101.9,Nonmetallic mineral mining and quarrying
+811200,81,prefix:8112_unique,prefix:8112,81,1,101.6,Electronic and precision equipment repair and maintenance
+314000,313TT,prefix:314_unique,prefix:314,313TT,1,97.2,Textile product mills
+488300,487OS,prefix:488_unique,prefix:488,487OS,1,93.4,Support activities for water transportation
+333600,333,prefix:3336_unique,prefix:3336,333,1,90.9,"Engine, turbine, and power transmission equipment manufacturing"
+321100,321,prefix:3211_unique,prefix:3211,321,1,89.4,Sawmills and wood preservation
+513110,511,manual_override,prefix:51,511|512|513|514,4,88.3,Newspaper publishers
+333300,333,prefix:3333_unique,prefix:3333,333,1,86.2,Commercial and service industry machinery manufacturing
+313000,313TT,prefix:313_unique,prefix:313,313TT,1,84.4,Textile mills
+322100,322,prefix:3221_unique,prefix:3221,322,1,82.4,"Pulp, paper, and paperboard mills"
+311300,311FT,prefix:3113_unique,prefix:3113,311FT,1,80.9,Sugar and confectionery product manufacturing
+334200,334,prefix:3342_unique,prefix:3342,334,1,80.8,Communications equipment manufacturing
+321200,321,prefix:3212_unique,prefix:3212,321,1,80.7,"Veneer, plywood, and engineered wood product manufacturing"
+315000,315AL,prefix:315_unique,prefix:315,315AL,1,79.1,Apparel manufacturing
+811400,81,prefix:8114_unique,prefix:8114,81,1,78.8,Personal and household goods repair and maintenance
+61110S,61,prefix:6111_unique,prefix:6111,61,1,78.7,Elementary and secondary schools; state
+6110Y2,61,prefix:611_unique,prefix:611,61,1,78.1,Other educational services; state and local (6114-7)
+61140P,61,prefix:6114_unique,prefix:6114,61,1,78.0,Business schools and computer and management training; private
+331100,331,prefix:3311_unique,prefix:3311,331,1,77.9,Iron and steel mills and ferroalloy manufacturing
+711110,711AS,prefix:7111_unique,prefix:7111,711AS,1,75.5,Theater companies and dinner theaters
+221112,22,prefix:2211_unique,prefix:2211,22,1,73.0,Fossil fuel electric power generation
+311100,311FT,prefix:3111_unique,prefix:3111,311FT,1,73.0,Animal food manufacturing
+332720,332,prefix:33272_unique,prefix:33272,332,1,72.9,"Turned product and screw, nut, and bolt manufacturing"
+424500,42,prefix:4245_unique,prefix:4245,42,1,72.2,Farm product raw material merchant wholesalers
+721200,721,prefix:721_unique,prefix:721,721,1,71.2,RV (recreational vehicle) parks and recreational camps
+457200,452,manual_override,prefix:45,452|4A0,2,68.9,Fuel dealers
+485300,485,prefix:485_unique,prefix:485,485,1,68.8,Taxi and limousine service
+61130L,61,prefix:6113_unique,prefix:6113,61,1,68.3,"Colleges, universities, and professional schools; local"
+483000,483,prefix:483_unique,prefix:483,483,1,67.2,Water transportation
+311200,311FT,prefix:3112_unique,prefix:3112,311FT,1,67.0,Grain and oilseed milling
+541720,5412OP,prefix:5417_unique,prefix:5417,5412OP,1,66.0,Research and development in the social sciences and humanities
+516120,511,manual_override,prefix:51,511|512|513|514,4,65.7,Television broadcasting stations
+459200,452,manual_override,prefix:45,452|4A0,2,63.4,Book retailers and news dealers
+331400,331,prefix:3314_unique,prefix:3314,331,1,61.300000000000004,Nonferrous metal (except aluminum) production and processing
+221300,22,prefix:2213_unique,prefix:2213,22,1,60.0,"Water, sewage and other systems"
+331200,331,prefix:3312_unique,prefix:3312,331,1,58.1,Steel product manufacturing from purchased steel
+481200,481,prefix:481_unique,prefix:481,481,1,58.099999999999994,Nonscheduled air transportation
+459300,452,manual_override,prefix:45,452|4A0,2,57.4,Florists
+331300,331,prefix:3313_unique,prefix:3313,331,1,57.1,Alumina and aluminum production and processing
+335200,335,prefix:3352_unique,prefix:3352,335,1,53.6,Household appliance manufacturing
+486000,486,prefix:486_unique,prefix:486,486,1,53.1,Pipeline transportation
+516110,511,manual_override,prefix:51,511|512|513|514,4,50.300000000000004,Radio broadcasting stations
+541920,5412OP,prefix:54192_unique,prefix:54192,5412OP,1,47.4,Photographic services
+485100,485,prefix:485_unique,prefix:485,485,1,46.1,Urban transit systems
+212200,212,prefix:2122_unique,prefix:2122,212,1,43.4,Metal ore mining
+113000,113FF,prefix:113_unique,prefix:113,113FF,1,41.6,Forestry and logging
+212100,212,prefix:2121_unique,prefix:2121,212,1,41.2,Coal mining
+711500,711AS,prefix:7115_unique,prefix:7115,711AS,1,41.2,"Independent artists, writers, and performers"
+488200,487OS,prefix:488_unique,prefix:488,487OS,1,40.2,Support activities for rail transportation
+488900,487OS,prefix:488_unique,prefix:488,487OS,1,40.0,Other support activities for transportation
+61170L,61,prefix:6117_unique,prefix:6117,61,1,38.800000000000004,Educational support services; local
+483100,483,prefix:483_unique,prefix:483,483,1,38.7,"Deep sea, coastal, and great lakes water transportation"
+113300,113FF,prefix:113_unique,prefix:113,113FF,1,38.6,Logging
+336900,3364OT,prefix:3369_unique,prefix:3369,3364OT,1,37.2,Other transportation equipment manufacturing
+221113,22,prefix:2211_unique,prefix:2211,22,1,37.0,Nuclear electric power generation
+237200,23,prefix:23_unique,prefix:23,23,1,35.9,Land subdivision
+62230S,622,prefix:622_unique,prefix:622,622,1,34.0,Specialty (except psychiatric and substance abuse) hospitals; state
+335100,335,prefix:3351_unique,prefix:3351,335,1,33.4,Electric lighting equipment manufacturing
+486200,486,prefix:486_unique,prefix:486,486,1,32.6,Pipeline transportation of natural gas
+487000,487OS,prefix:487_unique,prefix:487,487OS,1,29.900000000000002,Scenic and sightseeing transportation
+311700,311FT,prefix:3117_unique,prefix:3117,311FT,1,28.7,Seafood product preparation and packaging
+525000,525,prefix:525_unique,prefix:525,525,1,28.3,"Funds, trusts, and other financial vehicles"
+483200,483,prefix:483_unique,prefix:483,483,1,27.0,Inland water transportation
+337900,337,prefix:3379_unique,prefix:3379,337,1,26.5,Other furniture related product manufacturing
+711400,711AS,prefix:7114_unique,prefix:7114,711AS,1,25.3,"Agents and managers for artists, athletes, entertainers, and other public figures"
+61120P,61,prefix:6112_unique,prefix:6112,61,1,24.7,Junior colleges; private
+485500,485,prefix:485_unique,prefix:485,485,1,22.9,Charter bus industry
+316000,315AL,prefix:316_unique,prefix:316,315AL,1,22.8,Leather and allied product manufacturing
+336500,3364OT,prefix:3365_unique,prefix:3365,3364OT,1,21.3,Railroad rolling stock manufacturing
+114000,113FF,prefix:114_unique,prefix:114,113FF,1,20.900000000000002,"Fishing, hunting and trapping"
+533000,532RL,prefix:533_unique,prefix:533,532RL,1,20.6,Lessors of nonfinancial intangible assets (except copyrighted works)
+512200,512,prefix:5122_unique,prefix:5122,512,1,20.3,Sound recording industries
+339910,339,prefix:33991_unique,prefix:33991,339,1,19.6,Jewelry and silverware manufacturing
+521000,521CI,prefix:521_unique,prefix:521,521CI,1,19.5,Monetary authorities-central bank
+525900,525,prefix:525_unique,prefix:525,525,1,17.3,Other investment pools and funds
+487200,487OS,prefix:487_unique,prefix:487,487OS,1,16.6,"Scenic and sightseeing transportation, water"
+221114,22,prefix:2211_unique,prefix:2211,22,1,15.3,Solar electric power generation
+485200,485,prefix:485_unique,prefix:485,485,1,14.700000000000001,Interurban and rural bus transportation
+334300,334,prefix:3343_unique,prefix:3343,334,1,14.5,Audio and video equipment manufacturing
+61150S,61,prefix:6115_unique,prefix:6115,61,1,13.3,Technical and trade schools; state
+486100,486,prefix:486_unique,prefix:486,486,1,11.4,Pipeline transportation of crude oil
+525100,525,prefix:525_unique,prefix:525,525,1,10.9,Insurance and employee benefit funds
+221115,22,prefix:2211_unique,prefix:2211,22,1,10.200000000000001,Wind electric power generation
+487100,487OS,prefix:487_unique,prefix:487,487OS,1,9.700000000000001,"Scenic and sightseeing transportation, land"
+721300,721,prefix:721_unique,prefix:721,721,1,9.6,"Rooming and boarding houses, dormitories, and workers' camps"
+312200,311FT,prefix:3122_unique,prefix:3122,311FT,1,9.200000000000001,Tobacco manufacturing
+61150L,61,prefix:6115_unique,prefix:6115,61,1,8.9,Technical and trade schools; local
+61160L,61,prefix:6116_unique,prefix:6116,61,1,7.8,Other schools and instruction; local
+334600,334,prefix:3346_unique,prefix:3346,334,1,7.6000000000000005,Manufacturing and reproducing magnetic and optical media
+1131-2,113FF,prefix:113_unique,prefix:113,113FF,1,7.1,Forestry
+221111,22,prefix:2211_unique,prefix:2211,22,1,6.7,Hydroelectric power generation
+486900,486,prefix:486_unique,prefix:486,486,1,6.1000000000000005,Other pipeline transportation
+221118,22,prefix:2211_unique,prefix:2211,22,1,2.9,Other electric power generation
+62220L,622,prefix:622_unique,prefix:622,622,1,2.4,Psychiatric and substance abuse hospitals; local
+487900,487OS,prefix:487_unique,prefix:487,487OS,1,2.0,"Scenic and sightseeing transportation, other"
+221117,22,prefix:2211_unique,prefix:2211,22,1,1.8000000000000003,Biomass electric power generation
+61140L,61,prefix:6114_unique,prefix:6114,61,1,1.4000000000000001,Business schools and computer and management training; local
+61140S,61,prefix:6114_unique,prefix:6114,61,1,0.6000000000000001,Business schools and computer and management training; state
+221116,22,prefix:2211_unique,prefix:2211,22,1,0.5,Geothermal electric power generation
+62230L,622,prefix:622_unique,prefix:622,622,1,0.2,Specialty (except psychiatric and substance abuse) hospitals; local

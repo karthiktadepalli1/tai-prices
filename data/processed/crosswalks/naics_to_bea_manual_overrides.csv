@@ -1,0 +1,47 @@
+naics_code,industry_title,employment_2024,bea_sector,candidate_bea_sectors,legacy_match_type,override_reason,review_status
+620000,Healthcare and social assistance,23676.4,621,621|622|623|624,prefix:62,manual_ambiguity_resolution_for_deterministic_mapping,PENDING_REVIEW
+44-450,Retail trade,15518.3,441,441|445|4A0,prefix:44,manual_ambiguity_resolution_for_deterministic_mapping,PENDING_REVIEW
+720000,Accommodation and food services,14184.0,721,721|722,prefix:72,manual_ambiguity_resolution_for_deterministic_mapping,PENDING_REVIEW
+31-330,Manufacturing,12812.5,311FT,311FT|313TT|315AL,prefix:31,manual_ambiguity_resolution_for_deterministic_mapping,PENDING_REVIEW
+540000,"Professional, scientific, and technical services",10802.1,5411,5411|5412OP|5415,prefix:54,manual_ambiguity_resolution_for_deterministic_mapping,PENDING_REVIEW
+541000,"Professional, scientific, and technical services",10802.1,5411,5411|5412OP|5415,prefix:541,manual_ambiguity_resolution_for_deterministic_mapping,PENDING_REVIEW
+560000,Administrative and support and waste management and remediation services,8951.8,561,561|562,prefix:56,manual_ambiguity_resolution_for_deterministic_mapping,PENDING_REVIEW
+520000,Finance and insurance,6688.0,521CI,521CI|523|524|525,prefix:52,manual_ambiguity_resolution_for_deterministic_mapping,PENDING_REVIEW
+48-490,Transportation and warehousing,6647.3,481,481|482|483|484|485|486|487OS,prefix:48,manual_ambiguity_resolution_for_deterministic_mapping,PENDING_REVIEW
+455000,General merchandise retailers,3202.2000000000003,452,452|4A0,prefix:45,manual_ambiguity_resolution_for_deterministic_mapping,PENDING_REVIEW
+510000,Information,2934.9,511,511|512|513|514,prefix:51,manual_ambiguity_resolution_for_deterministic_mapping,PENDING_REVIEW
+710000,"Arts, entertainment, and recreation",2617.7,711AS,711AS|713,prefix:71,manual_ambiguity_resolution_for_deterministic_mapping,PENDING_REVIEW
+513-90,"Publishing, broadcasting, and content providers",2531.9,511,511|512|513|514,prefix:51,manual_ambiguity_resolution_for_deterministic_mapping,PENDING_REVIEW
+530000,Real estate and rental and leasing,2421.9,HS,532RL|HS|ORE,prefix:53,manual_ambiguity_resolution_for_deterministic_mapping,PENDING_REVIEW
+531000,Real estate,1818.1,HS,HS|ORE,prefix:531,manual_ambiguity_resolution_for_deterministic_mapping,PENDING_REVIEW
+336000,Transportation equipment manufacturing,1787.3,3361MV,3361MV|3364OT,prefix:336,manual_ambiguity_resolution_for_deterministic_mapping,PENDING_REVIEW
+459000,"Sporting goods, hobby, musical instrument, book, and miscellaneous retailers",1500.8,452,452|4A0,prefix:45,manual_ambiguity_resolution_for_deterministic_mapping,PENDING_REVIEW
+110000,"Agriculture, forestry, fishing, and hunting",1416.3999999999999,111CA,111CA|113FF,prefix:11,manual_ambiguity_resolution_for_deterministic_mapping,PENDING_REVIEW
+458000,"Clothing, clothing accessories, shoe, and jewelry retailers",1130.7,452,452|4A0,prefix:45,manual_ambiguity_resolution_for_deterministic_mapping,PENDING_REVIEW
+456000,Health and personal care retailers,1083.2,452,452|4A0,prefix:45,manual_ambiguity_resolution_for_deterministic_mapping,PENDING_REVIEW
+456100,Health and personal care retailers,1083.2,452,452|4A0,prefix:45,manual_ambiguity_resolution_for_deterministic_mapping,PENDING_REVIEW
+457000,Gasoline stations and fuel dealers,1049.7,452,452|4A0,prefix:45,manual_ambiguity_resolution_for_deterministic_mapping,PENDING_REVIEW
+457100,Gasoline stations,978.8999999999999,452,452|4A0,prefix:45,manual_ambiguity_resolution_for_deterministic_mapping,PENDING_REVIEW
+458100,Clothing and clothing accessories retailers,834.4,452,452|4A0,prefix:45,manual_ambiguity_resolution_for_deterministic_mapping,PENDING_REVIEW
+449000,"Furniture, home furnishings, electronics, and appliance retailers",802.1,441,441|445|4A0,prefix:44,manual_ambiguity_resolution_for_deterministic_mapping,PENDING_REVIEW
+5136A9,"Miscellaneous information services (5131, 516, 519)",787.8,511,511|512|513|514,prefix:51,manual_ambiguity_resolution_for_deterministic_mapping,PENDING_REVIEW
+456110,Pharmacies and drug retailers,706.1,452,452|4A0,prefix:45,manual_ambiguity_resolution_for_deterministic_mapping,PENDING_REVIEW
+513200,Software publishers,638.1,511,511|512|513|514,prefix:51,manual_ambiguity_resolution_for_deterministic_mapping,PENDING_REVIEW
+210000,"Mining, quarrying, and oil and gas extraction",580.0,211,211|212|213,prefix:21,manual_ambiguity_resolution_for_deterministic_mapping,PENDING_REVIEW
+459900,Other miscellaneous retailers,480.0,452,452|4A0,prefix:45,manual_ambiguity_resolution_for_deterministic_mapping,PENDING_REVIEW
+449100,Furniture and home furnishings retailers,406.9,441,441|445|4A0,prefix:44,manual_ambiguity_resolution_for_deterministic_mapping,PENDING_REVIEW
+4590A1,Miscellaneous store retailers (4594 and 4595 only),401.5,452,452|4A0,prefix:45,manual_ambiguity_resolution_for_deterministic_mapping,PENDING_REVIEW
+449200,Electronics and appliance retailers,393.4,441,441|445|4A0,prefix:44,manual_ambiguity_resolution_for_deterministic_mapping,PENDING_REVIEW
+516000,Broadcasting and Content Providers,335.7,511,511|512|513|514,prefix:51,manual_ambiguity_resolution_for_deterministic_mapping,PENDING_REVIEW
+459110,Sporting goods retailers,295.90000000000003,452,452|4A0,prefix:45,manual_ambiguity_resolution_for_deterministic_mapping,PENDING_REVIEW
+513100,"Newspaper, Periodical, Book, and Directory Publishers",267.6,511,511|512|513|514,prefix:51,manual_ambiguity_resolution_for_deterministic_mapping,PENDING_REVIEW
+516210,"Media streaming distribution services, social networks, and other media networks and content providers",217.7,511,511|512|513|514,prefix:51,manual_ambiguity_resolution_for_deterministic_mapping,PENDING_REVIEW
+458200,Shoe retailers,168.7,452,452|4A0,prefix:45,manual_ambiguity_resolution_for_deterministic_mapping,PENDING_REVIEW
+458300,"Jewelry, luggage, and leather goods retailers",122.8,452,452|4A0,prefix:45,manual_ambiguity_resolution_for_deterministic_mapping,PENDING_REVIEW
+516100,Radio and Television Broadcasting Stations,116.2,511,511|512|513|514,prefix:51,manual_ambiguity_resolution_for_deterministic_mapping,PENDING_REVIEW
+513110,Newspaper publishers,88.3,511,511|512|513|514,prefix:51,manual_ambiguity_resolution_for_deterministic_mapping,PENDING_REVIEW
+457200,Fuel dealers,68.9,452,452|4A0,prefix:45,manual_ambiguity_resolution_for_deterministic_mapping,PENDING_REVIEW
+516120,Television broadcasting stations,65.7,511,511|512|513|514,prefix:51,manual_ambiguity_resolution_for_deterministic_mapping,PENDING_REVIEW
+459200,Book retailers and news dealers,63.4,452,452|4A0,prefix:45,manual_ambiguity_resolution_for_deterministic_mapping,PENDING_REVIEW
+459300,Florists,57.4,452,452|4A0,prefix:45,manual_ambiguity_resolution_for_deterministic_mapping,PENDING_REVIEW
+516110,Radio broadcasting stations,50.300000000000004,511,511|512|513|514,prefix:51,manual_ambiguity_resolution_for_deterministic_mapping,PENDING_REVIEW
